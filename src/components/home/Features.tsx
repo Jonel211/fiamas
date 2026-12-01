@@ -88,13 +88,13 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
               <div className="relative sm:w-[46%] min-h-[220px] sm:min-h-full bg-brand-primary p-6 flex flex-col items-center justify-center">
                 <div className="bg-surface-yellow-soft rounded-2xl p-4 text-center shadow-lg border-2 border-dashed border-brand-primary w-full max-w-[230px]">
                   <span className="text-[11px] font-extrabold uppercase text-ink block">
-                    Recibos por WhatsApp
+                    Vouchers por WhatsApp
                   </span>
                   <div className="font-display font-extrabold text-brand-primary text-3xl sm:text-4xl leading-none mt-1">
-                    1 TOQUE
+                    3 TONOS
                   </div>
                   <span className="text-[11px] font-bold text-ink-soft block mt-1">
-                    Con fecha, hora y víveres
+                    Respetuoso • Firme • Urgente
                   </span>
                 </div>
                 <div className="flex items-center gap-3 mt-4">
@@ -135,13 +135,13 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
               <div className="sm:w-[54%] p-7 sm:p-9 flex flex-col justify-between">
                 <div>
                   <span className="text-sm font-extrabold text-ink block">
-                    Límites de crédito
+                    Límites y Ranking de Scoring
                   </span>
                   <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[30px] leading-[1.12] mt-1">
-                    Asigna un tope de fiado para cada vecino
+                    Asigna un tope de fiado y mide el score de cada vecino
                   </h3>
                   <p className="text-sm sm:text-base text-ink mt-3 leading-relaxed">
-                    Según el historial de pago de tu cliente.
+                    Puntaje automático de 0 a 100 con historial y podio Top 3 de mejores pagadores.
                   </p>
                 </div>
                 <div className="pt-5">
@@ -163,10 +163,10 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 />
                 <div className="mt-3 bg-brand-primary text-white rounded-xl px-4 py-2 text-center shadow">
                   <span className="text-[10px] uppercase font-bold block opacity-90">
-                    Recuperación de hasta
+                    Puntaje de pagador
                   </span>
                   <span className="font-display font-extrabold text-2xl sm:text-3xl leading-none">
-                    98% FIADOS
+                    0 a 100 PTS
                   </span>
                 </div>
               </div>
@@ -179,13 +179,13 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
               <div className="sm:w-[54%] p-7 sm:p-9 flex flex-col justify-between">
                 <div>
                   <span className="text-sm font-extrabold text-ink block">
-                    Modo sin internet
+                    Multi-tienda, Offline y Nube
                   </span>
                   <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[30px] leading-[1.12] mt-1">
-                    Despreocúpate y asegura las cuentas de tu tienda
+                    Gestiona varias bodegas sin depender del internet
                   </h3>
                   <p className="text-sm sm:text-base text-ink mt-3 leading-relaxed">
-                    Protege tu cartera contra robo, pérdida de celular o cortes de señal.
+                    Trabaja offline con SQLite local, comparte tu QR propio y activa sincronización en la nube (Premium).
                   </p>
                 </div>
                 <div className="pt-5">
@@ -231,11 +231,11 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
               <div className="sm:w-[54%] p-7 sm:p-10 flex flex-col justify-between">
                 <div>
                   <h3 className="font-display font-extrabold italic text-brand-primary text-3xl sm:text-[38px] leading-[1.08]">
-                    Cierres de Caja y Yape / Plin
+                    Cobros múltiples en Efectivo, Yape y Plin
                   </h3>
                   <p className="text-base sm:text-lg text-ink mt-4 leading-relaxed">
-                    Registra abonos parciales o totales en efectivo, Yape o Plin. Conoce al segundo cuánto fiaste hoy y
-                    cuánto dinero entró a tu caja.
+                    Registra pagos parciales, totales o de varios fiados juntos eligiendo Efectivo, Yape, Plin o
+                    referencia bancaria, generando boleta de comprobante al instante.
                   </p>
                 </div>
                 <div className="pt-6">
@@ -264,11 +264,11 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
               <div className="sm:w-[54%] p-7 sm:p-10 flex flex-col justify-between">
                 <div>
                   <h3 className="font-display font-extrabold italic text-brand-primary text-3xl sm:text-[38px] leading-[1.08]">
-                    Panel Web Administrativo
+                    Reportes Financieros y Exportación PDF
                   </h3>
                   <p className="text-base sm:text-lg text-ink mt-4 leading-relaxed">
-                    ¿Quieres ver todo en grande? Ingresa desde tu laptop o PC para revisar métricas de cobranza,
-                    auditar movimientos y exportar reportes a Excel o PDF.
+                    Visualiza gráficas interactivas por día, semana, mes o histórico y exporta 5 tipos de reportes PDF
+                    listos para imprimir o compartir: General, Fiados, Por Cobrar, Cobros y Top Productos.
                   </p>
                 </div>
                 <div className="pt-6">

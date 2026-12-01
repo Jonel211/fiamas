@@ -67,9 +67,12 @@ export const ContactSupport: React.FC = () => {
               <p className="text-base text-ink mt-3 leading-relaxed">
                 Si prefieres hablar con un asesor de soporte para configurar tu tienda o migrar tu libreta.
               </p>
-              <div className="mt-5 p-4 bg-white rounded-2xl font-display font-extrabold text-xl text-brand-primary text-center shadow-xs">
-                +51 967343698
-              </div>
+              <a
+                href="tel:+51967343698"
+                className="mt-5 block p-4 bg-white rounded-2xl font-display font-extrabold text-xl text-brand-primary text-center shadow-xs hover:underline"
+              >
+                +51 967 343 698
+              </a>
             </div>
 
             <div className="pt-5 mt-5 border-t border-ink/15 text-xs sm:text-sm font-bold text-ink flex items-center gap-2">

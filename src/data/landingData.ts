@@ -4,45 +4,53 @@ export const NOTEBOOK_PAINS = [
   {
     id: 'p1',
     title: 'Hojas rotas, borrosas o extraviadas',
-    description: 'El papel se moja, se deteriora y con el tiempo los apuntes a lápiz se vuelven ilegibles, perdiendo para siempre el registro de lo que te deben.'
+    description:
+      'El papel se moja, se deteriora y con el tiempo los apuntes a lápiz se vuelven ilegibles, perdiendo para siempre el registro de lo que te deben.'
   },
   {
     id: 'p2',
     title: 'Cuentas que no cuadran al fin de semana',
-    description: 'Calcular a mano fiados y abonos parciales toma horas al cierre de la jornada y provoca constantes errores involuntarios de suma.'
+    description:
+      'Calcular a mano fiados y abonos parciales toma horas al cierre de la jornada y provoca constantes errores involuntarios de suma.'
   },
   {
     id: 'p3',
     title: 'Incomodidad y discusiones al cobrar',
-    description: 'Cobrar de palabra genera momentos tensos con vecinos conocidos: "¡Doña Rosa, yo ya le había abonado!", sin comprobantes para demostrarlo.'
+    description:
+      'Cobrar de palabra genera momentos tensos con vecinos conocidos: "¡Doña Rosa, yo ya le había abonado!", sin comprobantes para demostrarlo.'
   },
   {
     id: 'p4',
     title: 'Cero límites de endeudamiento',
-    description: 'Sin alertas visibles, los clientes acumulan deudas superiores a lo que pueden pagar, afectando directamente la liquidez de tu tienda.'
+    description:
+      'Sin alertas visibles, los clientes acumulan deudas superiores a lo que pueden pagar, afectando directamente la liquidez de tu tienda.'
   }
 ];
 
 export const FIAMAS_ADVANTAGES = [
   {
     id: 'a1',
-    title: 'Respaldo automático 24/7 en la nube',
-    description: 'Aunque pierdas o cambies tu celular, tus clientes y saldos están protegidos y listos para consultarse desde cualquier dispositivo.'
+    title: 'Funciona sin internet y respalda en la nube',
+    description:
+      'Registra fiados y abonos aunque se corte el internet en tu bodega gracias al almacenamiento local, y activa la sincronización en la nube con el plan Premium.'
   },
   {
     id: 'a2',
     title: 'Cálculo de saldos automático al instante',
-    description: 'Cada fiado o abono actualiza el saldo deudor al segundo. Sabes con exactitud cuánto dinero tienes en la calle en todo momento.'
+    description:
+      'Cada fiado o abono en Efectivo, Yape o Plin actualiza el saldo deudor al segundo. Sabes con exactitud cuánto dinero tienes por cobrar en todo momento.'
   },
   {
     id: 'a3',
-    title: 'Comprobantes transparentes por WhatsApp',
-    description: 'Envía con un clic el recibo de compra con fecha y desglose de víveres. Cuentas claras mantienen amistades y clientes leales.'
+    title: 'Vouchers y recordatorios por WhatsApp en 3 tonos',
+    description:
+      'Envía vouchers en imagen con el logo de tu tienda o mensajes por WhatsApp eligiendo tono Respetuoso, Firme o Urgente. Cuentas claras mantienen clientes leales.'
   },
   {
     id: 'a4',
-    title: 'Semáforo y límites de crédito por vecino',
-    description: 'Configura el límite prudente para cada persona. La app te avisa en pantalla cuando alguien está por exceder su monto autorizado.'
+    title: 'Límites de crédito y Ranking de Scoring (0 a 100)',
+    description:
+      'Configura el tope de crédito para cada vecino y consulta su puntaje de pagador con podio Top 3 e historial de cumplimiento.'
   }
 ];
 
@@ -50,37 +58,40 @@ export const SOLUTION_PILLARS = [
   {
     id: 'sp1',
     icon: 'Smartphone',
-    title: 'Aplicación Móvil para el Mostrador',
+    title: 'App Fiamas Tendero',
     tech: 'Flutter (Android & iOS)',
-    description: 'Diseñada para operar con rapidez en la barra de atención. Registra fiados en 5 segundos, consulta saldos y opera sin internet.',
+    description:
+      'Diseñada para operar con rapidez en mostrador. Registra fiados con escáner de barras, controla varias tiendas, exporta reportes PDF y opera sin internet.',
     points: [
-      'Registro ultra veloz de compras fiadas',
-      'Recordatorios amigables de WhatsApp en un toque',
-      'Modo Offline-First con sincronización en tiempo real'
+      'Registro veloz de fiados por unidad o peso (kg) y escáner de barras',
+      'Vouchers PNG y recordatorios por WhatsApp en 3 tonos (Respetuoso, Firme, Urgente)',
+      'Reportes financieros con gráficas exportables en PDF y modo Offline con SQLite'
     ]
   },
   {
     id: 'sp2',
-    icon: 'Monitor',
-    title: 'Panel Web de Gestión Comercial',
-    tech: 'React + TypeScript + Vite',
-    description: 'Para dueños y gerentes. Visualiza métricas de liquidez, estados de cuenta consolidados, exportación a Excel y catálogo de productos.',
+    icon: 'Users',
+    title: 'App Fiamas Clientes',
+    tech: 'Android & iOS',
+    description:
+      'Para tus vecinos y clientes frecuentes. Se vinculan escaneando el QR de tu bodega y consultan en vivo sus fiados, límite disponible, score y boletas de pago.',
     points: [
-      'Dashboard con métricas de cobranza y mora',
-      'Exportación de reportes contables a Excel y PDF',
-      'Gestión de inventario y límites globales'
+      'Vinculación inmediata escaneando el código QR de cada tienda',
+      'Consulta de saldo total, límite usado/disponible y score de pagador (0 a 100)',
+      'Historial de pagos con comprobante visual descargable y notificaciones'
     ]
   },
   {
     id: 'sp3',
     icon: 'Server',
     title: 'Core Backend y Nube Segura',
-    tech: 'Node.js + PostgreSQL',
-    description: 'Infraestructura empresarial con encriptación bcrypt, tokens JWT y base de datos relacional para resguardar cada centavo registrado.',
+    tech: 'Node.js + Express + PostgreSQL',
+    description:
+      'Infraestructura empresarial con contraseñas cifradas, verificación telefónica SMS (OTP), tokens JWT y base de datos relacional para resguardar cada movimiento.',
     points: [
-      'Autenticación robusta y roles de usuario',
-      'Persistencia inmutable de transacciones',
-      'Respaldos automáticos diarios sin pérdida de datos'
+      'Autenticación segura con verificación SMS y recuperación de contraseña',
+      'Gestión multi-tienda y sincronización en la nube (Plan Premium)',
+      'Historial inmutable de fiados, pagos y evolución de scoring'
     ]
   }
 ];
@@ -90,41 +101,46 @@ export const BENEFITS: BenefitItem[] = [
     id: 'b1',
     icon: 'ShieldCheck',
     title: 'Recupera hasta el 98% de tus fiados',
-    description: 'Elimina las deudas perdidas u olvidadas entre hojas rotas o tachones ilegibles. Cada centavo queda registrado con fecha, hora y productos.',
+    description:
+      'Elimina las deudas perdidas u olvidadas entre hojas rotas o tachones ilegibles. Cada fiado queda registrado con fecha, hora y detalle de productos.',
     highlight: '+35% de liquidez mensual',
     metric: '98% tasa de cobro'
   },
   {
     id: 'b2',
     icon: 'SlidersHorizontal',
-    title: 'Límites de crédito por cliente',
-    description: 'Asigna a cada vecino un tope máximo de endeudamiento basado en su historial. El sistema te alerta en pantalla antes de sobrepasar el límite acordado.',
+    title: 'Límites de crédito y Score de pagador',
+    description:
+      'Asigna a cada vecino un tope máximo de fiado y evalúa su puntualidad con un puntaje de 0 a 100 y ranking de mejores pagadores.',
     highlight: 'Cero sorpresas al fin de mes',
-    metric: 'Control de riesgo 100%'
+    metric: 'Score 0–100 en vivo'
   },
   {
     id: 'b3',
     icon: 'MessageCircleCheck',
-    title: 'Cobranza cordial por WhatsApp',
-    description: 'Se acabó la incomodidad de cobrar en persona. Envía con un toque estados de cuenta claros, transparentes y amigables directamente a su WhatsApp.',
+    title: 'Cobranza por WhatsApp con voucher visual',
+    description:
+      'Genera un voucher con el logo de tu bodega y envíalo por WhatsApp eligiendo tono Respetuoso, Firme o Urgente con un solo toque.',
     highlight: 'Sin fricciones ni penas',
-    metric: '9 de cada 10 pagan a tiempo'
+    metric: '3 tonos personalizables'
   },
   {
     id: 'b4',
     icon: 'CloudSync',
-    title: 'Tus cuentas a salvo para siempre',
-    description: 'Si tu celular se cae o cambias de equipo, tus registros están sincronizados en la nube con respaldo seguro. Nunca más perderás las cuentas de tu negocio.',
-    highlight: 'Respaldo automático 24/7',
-    metric: '0 riesgo de extravío'
+    title: 'Modo Offline + Sincronización Premium',
+    description:
+      'Opera sin internet con base de datos local en tu celular y activa la sincronización automática en la nube con el plan Premium para respaldar tus cuentas.',
+    highlight: 'Operación continua',
+    metric: '100% funcional offline'
   },
   {
     id: 'b5',
     icon: 'TrendingUp',
-    title: 'Visión financiera en tiempo real',
-    description: 'Conoce con exactitud cuánto dinero tienes en la calle por cobrar, cuánto cobraste hoy y quiénes son tus clientes más cumplidos y confiables.',
+    title: 'Reportes financieros y exportación PDF',
+    description:
+      'Visualiza gráficas de fiados, cobros y productos más vendidos por día, semana, mes o histórico, y exporta 5 tipos de reportes en PDF.',
     highlight: 'Control total de tu negocio',
-    metric: 'Reportes instantáneos'
+    metric: '5 reportes PDF listos'
   }
 ];
 
@@ -132,43 +148,49 @@ export const FEATURES: FeatureItem[] = [
   {
     id: 'f1',
     icon: 'Clock',
-    title: 'Anotación en menos de 5 segundos',
-    description: 'Diseñado especialmente para el ajetreo del mostrador. Abre la app, busca el nombre, pon el monto y listo.',
-    tag: 'Agilidad pura'
+    title: 'Despacho con escáner y venta por peso',
+    description:
+      'Escanea códigos de barras con la cámara o selecciona productos por unidad o kilogramo para anotar el fiado en segundos.',
+    tag: 'Agilidad en mostrador'
   },
   {
     id: 'f2',
     icon: 'Receipt',
-    title: 'Tickets y comprobantes digitales',
-    description: 'Envía a tu cliente el comprobante desglosado con los productos adquiridos por mensaje o compártelo al instante.',
+    title: 'Vouchers PNG y cobranza por WhatsApp',
+    description:
+      'Comparte vouchers con el logo de tu tienda y elige entre recordatorio Respetuoso, Firme o Urgente directamente al WhatsApp del vecino.',
     tag: 'Transparencia'
   },
   {
     id: 'f3',
     icon: 'AlertCircle',
-    title: 'Perfil y semáforo de fiadores',
-    description: 'Identifica de un vistazo quién está al día (verde), quién está cerca a su límite (amarillo) y quién tiene atraso (rojo).',
+    title: 'Ranking de Scoring y límites por vecino',
+    description:
+      'Visualiza el puntaje de pago de 0 a 100 de cada cliente, su historial de scoring y el podio Top 3 de tus vecinos más puntuales.',
     tag: 'Gestión inteligente'
   },
   {
     id: 'f4',
     icon: 'History',
-    title: 'Abonos parciales y saldos',
-    description: 'Permite a los clientes abonar pequeñas cantidades. Fiamas recalcula y actualiza el saldo remanente automáticamente.',
+    title: 'Cobros múltiples en Efectivo, Yape y Plin',
+    description:
+      'Registra pagos parciales, totales o múltiples eligiendo Efectivo, Yape, Plin o referencia bancaria, con comprobante para el cliente.',
     tag: 'Flexibilidad'
   },
   {
     id: 'f5',
     icon: 'WifiOff',
-    title: 'Modo sin internet (Offline-First)',
-    description: '¿Se fue la señal en el local? Sigue anotando sin interrupciones. La app sincroniza todo al recuperar la conexión.',
+    title: 'Modo sin internet (SQLite Offline)',
+    description:
+      '¿Se fue la señal en tu bodega? Sigue anotando fiados sin interrupciones en tu celular y sincroniza en la nube al activar el plan Premium.',
     tag: 'Confiable'
   },
   {
     id: 'f6',
     icon: 'FileSpreadsheet',
-    title: 'Panel web para administración',
-    description: 'Monitoreo gerencial desde cualquier computadora para ver métricas consolidadas, exportar a Excel y gestionar inventario.',
+    title: 'Multi-tienda, QR propio y Reportes PDF',
+    description:
+      'Administra varias tiendas en una cuenta, imprime el código QR con tu logo para vincular clientes y exporta reportes PDF con gráficas.',
     tag: 'Plataforma completa'
   }
 ];
@@ -176,57 +198,64 @@ export const FEATURES: FeatureItem[] = [
 export const HOW_IT_WORKS_STEPS = [
   {
     number: '01',
-    title: 'Descarga e instala Fiamas',
-    description: 'Disponible gratis en Google Play y App Store. Crea tu cuenta de comerciante en menos de un minuto sólo con tu número de teléfono.',
-    badge: '1 minuto'
+    title: 'Registra tu cuenta y tu bodega',
+    description:
+      'Ingresa tus datos (nombre, DNI de 8 dígitos, celular de 9 dígitos, nombre y dirección de tu tienda y RUC opcional) y valida con código SMS.',
+    badge: 'Verificación SMS'
   },
   {
     number: '02',
-    title: 'Crea tu lista de clientes de confianza',
-    description: 'Agrega a tus vecinos habituales con su nombre, teléfono y el límite de crédito que consideres prudente otorgarles.',
-    badge: 'Fácil importación'
+    title: 'Arma tu inventario con categorías y escáner',
+    description:
+      'Crea categorías con colores e íconos, registra tus productos con foto, precio por unidad o por kilo (kg) y su código de barras.',
+    badge: 'Unidad o peso'
   },
   {
     number: '03',
-    title: 'Anota los fiados y abonos al instante',
-    description: 'Cada vez que alguien pida fiado o deje un abono, regístralo con 3 toques mientras lo atiendes en el mostrador.',
-    badge: 'Menos de 5 seg'
+    title: 'Vincula vecinos con tu código QR',
+    description:
+      'Descarga o comparte el QR de tu bodega para que tus clientes se vinculen desde su app, o regístralos manualmente y asigna su límite de fiado.',
+    badge: 'QR + Límite'
   },
   {
     number: '04',
-    title: 'Cobra sin roces y mantén el flujo sano',
-    description: 'Envía recordatorios amables y transparentes por WhatsApp. Tus clientes agradecen el orden y tu dinero regresa a tu caja.',
-    badge: 'Cobro garantizado'
+    title: 'Anota fiados, cobra y exporta reportes PDF',
+    description:
+      'Despacha con el escáner, envía vouchers por WhatsApp en 3 tonos, registra cobros en Efectivo, Yape o Plin y descarga reportes PDF.',
+    badge: 'Control total'
   }
 ];
 
 export const TESTIMONIALS: TestimonialItem[] = [
   {
     id: 't1',
-    quote: 'Antes tenía tres cuadernos con esquinas dobladas y hojas que los niños manchaban con grasa. Perdía fácil $400 al mes que nunca cobraba. Con Fiamas todo está claro y mis vecinos me pagan puntuales por WhatsApp.',
+    quote:
+      'Antes tenía tres cuadernos con hojas manchadas y perdía fácil S/ 450 al mes en fiados que nadie recordaba. Con Fiamas envío el voucher con el logo de mi bodega por WhatsApp y mis vecinos pagan puntuales.',
     name: 'Doña Rosaura Méndez',
-    businessName: 'Abarrotes Don Chema',
-    location: 'Guadalajara, México',
+    businessName: 'Bodega Don Chema',
+    location: 'San Juan de Lurigancho, Lima',
     rating: 5,
-    recoveredAmount: '+$480/mes recuperados',
+    recoveredAmount: '+S/ 480/mes recuperados',
     image: 'https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=150&auto=format&fit=crop&q=80'
   },
   {
     id: 't2',
-    quote: 'Lo mejor es el control del límite. Tengo clientes que se emocionaban pidiendo fiado y al fin de mes no les alcanzaba el sueldo para pagarme. Ahora la app me avisa cuando llegan al tope y acordamos fechas claras.',
+    quote:
+      'Lo mejor es el límite de crédito y el ranking de scoring. Ahora sé qué vecinos tienen score alto para ampliarles el tope y la app me avisa cuando alguien se acerca a su límite antes de fiar de más.',
     name: 'Segundo Alvarado',
     businessName: 'Bodega & Minimarket San Martín',
-    location: 'Lima, Perú',
+    location: 'Trujillo, Perú',
     rating: 5,
     recoveredAmount: 'Cero clientes en mora',
     image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&auto=format&fit=crop&q=80'
   },
   {
     id: 't3',
-    quote: 'Me daba muchísima pena cobrarle al vecino de enfrente. Con el mensaje automático de Fiamas no hay discusiones ni malentendidos: ven el detalle de lo que llevaron y me pagan sin poner mala cara.',
+    quote:
+      'Me daba pena cobrarle al vecino de enfrente. Con los recordatorios en tono respetuoso de Fiamas y el comprobante de pago por Yape o efectivo, todos ven el detalle exacto y nunca hay malentendidos.',
     name: 'Gladys Morales',
-    businessName: 'Supertienda La Confianza',
-    location: 'Medellín, Colombia',
+    businessName: 'Abarrotes La Confianza',
+    location: 'Arequipa, Perú',
     rating: 5,
     recoveredAmount: '95% de cobro semanal',
     image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=150&auto=format&fit=crop&q=80'
@@ -236,39 +265,59 @@ export const TESTIMONIALS: TestimonialItem[] = [
 export const FAQS: FaqItem[] = [
   {
     id: 'faq1',
-    category: 'general',
+    category: 'clientes',
     question: '¿Mis clientes necesitan tener instalada la aplicación Fiamas?',
-    answer: 'No, tus clientes no necesitan descargar ninguna aplicación. Ellos reciben los detalles de su cuenta y recordatorios de pago directamente en su WhatsApp habitual mediante mensajes claros y enlaces web seguros donde pueden ver su recibo digital.'
+    answer:
+      'No es obligatorio. Puedes registrar fiados y enviarles su voucher visual o recordatorio directamente por WhatsApp sin que instalen nada. Además, si desean llevar su propio control, pueden descargar la App Fiamas Clientes en su celular, escanear el código QR de tu bodega y ver en tiempo real sus fiados, su límite disponible, su score de pagador (0 a 100) y sus comprobantes de pago.'
   },
   {
     id: 'faq2',
     category: 'general',
-    question: '¿Qué sucede si se va la luz o me quedo sin conexión a internet en la tienda?',
-    answer: 'Fiamas cuenta con tecnología offline-first. Puedes seguir registrando fiados, buscando clientes y anotando abonos sin internet. En cuanto el celular detecte señal móvil o Wi-Fi, todo se sincroniza automáticamente con el servidor.'
+    question: '¿Qué sucede si se va la señal o me quedo sin internet en la bodega?',
+    answer:
+      'Fiamas Tendero cuenta con almacenamiento local (modo offline con SQLite) para que sigas registrando fiados y consultando saldos sin conexión. Además, con la función Premium de Sincronización en la nube puedes respaldar y sincronizar automáticamente toda tu información apenas recuperes señal.'
   },
   {
     id: 'faq3',
-    category: 'seguridad',
-    question: '¿Qué pasa si pierdo o me roban el celular?',
-    answer: 'A diferencia del cuaderno de papel tradicional que si se moja o se extravía pierdes todo tu capital, con Fiamas tus datos están encriptados y guardados en la nube. Sólo debes instalar la app en un nuevo teléfono, ingresar tu número y recuperarás toda tu información intacta en segundos.'
+    category: 'clientes',
+    question: '¿Cómo pagan los clientes su deuda y qué medios de pago soporta?',
+    answer:
+      'El cliente realiza el pago directamente en tu tienda usando Efectivo, Yape, Plin u otro medio que aceptes (como transferencia). Tú registras el abono parcial o total en Fiamas Tendero indicando el método de pago, el saldo se actualiza al instante y el cliente puede ver o compartir su comprobante de pago.'
   },
   {
     id: 'faq4',
-    category: 'costos',
-    question: '¿La aplicación tiene algún costo para mi negocio?',
-    answer: 'Puedes descargar Fiamas y utilizar el plan inicial gratuito con hasta 30 clientes registrados y funciones completas de fiado. Para tiendas de alto volumen, contamos con un plan Pro muy accesible pensado en la economía popular de los tenderos.'
+    category: 'general',
+    question: '¿Qué es el Score de Pagador y para qué sirve el Ranking?',
+    answer:
+      'Es un puntaje automático de 0 a 100 que mide qué tan puntual paga cada cliente: sube cuando cumple a tiempo y baja si presenta atrasos. Desde el Ranking de Scoring puedes ver el promedio de tu tienda, filtrar por categoría y reconocer a tu Top 3 de mejores pagadores.'
   },
   {
     id: 'faq5',
     category: 'clientes',
-    question: '¿Cómo son los mensajes de cobro por WhatsApp? ¿Son agresivos?',
-    answer: 'En lo absoluto. Los mensajes fueron redactados por expertos en relaciones comerciales comunitarias. Son cálidos, cordiales y transparentes. Incluyen un saludo afectuoso, el desglose de productos y un agradecimiento por su preferencia.'
+    question: '¿Cómo son los recordatorios de cobro por WhatsApp? ¿Son agresivos?',
+    answer:
+      'En absoluto. Fiamas te permite elegir entre 3 tonos según el caso: Respetuoso (cálido y cordial), Firme o Urgente. Incluso puedes enviar un voucher en imagen con el logo de tu tienda y el detalle exacto de los productos fiados para evitar malentendidos.'
   },
   {
     id: 'faq6',
     category: 'general',
-    question: '¿Puedo acceder desde mi computadora además de mi celular?',
-    answer: 'Sí. Fiamas cuenta con un panel de administración web (fiamas-tiendas) al que puedes acceder desde cualquier navegador en laptop o computadora para ver reportes detallados, imprimir estados de cuenta o exportar datos a Excel.'
+    question: '¿Puedo administrar más de una tienda y descargar reportes?',
+    answer:
+      'Sí. Con tu cuenta de tendero puedes crear y administrar varias bodegas o sucursales desde "Mis Tiendas". En cada una verás gráficas de rendimiento (hoy, semana, mes o histórico) y podrás exportar 5 tipos de reportes en PDF: General, Fiados, Por Cobrar, Cobros y Productos Más Vendidos.'
+  },
+  {
+    id: 'faq7',
+    category: 'seguridad',
+    question: '¿Fiamas emite boletas o facturas electrónicas ante la SUNAT?',
+    answer:
+      'No. Fiamas es una herramienta de control interno de fiados, inventario y cobranzas. Los vouchers, comprobantes de pago y reportes PDF generados en la app son de uso informativo y administrativo, y no reemplazan comprobantes de pago oficiales ante la SUNAT.'
+  },
+  {
+    id: 'faq8',
+    category: 'costos',
+    question: '¿Qué incluye la versión gratuita y qué ofrece la función Premium?',
+    answer:
+      'Puedes descargar y usar Fiamas gratis para registrar clientes, inventario con escáner, fiados, abonos, límites de crédito, ranking de scoring, recordatorios por WhatsApp y reportes PDF. La sincronización automática de respaldo en la nube forma parte de la función Premium, que puedes activar contactando a nuestro equipo de soporte.'
   }
 ];
 
@@ -279,21 +328,25 @@ export const INTRO_STEPS: StepSlide[] = [
   {
     number: '01',
     title: '¿Qué es Fiamas y cómo funciona?',
-    description: 'Fiamas es una app para bodegas y tiendas de barrio que reemplaza el cuaderno de fiados. Anotas cada compra a crédito en segundos y la app calcula el saldo de cada cliente automáticamente.'
+    description:
+      'Fiamas es el ecosistema móvil para bodegas y tiendas de barrio que reemplaza el cuaderno de fiados. Escaneas productos por unidad o peso, anotas el crédito en segundos y la app actualiza el saldo de cada cliente automáticamente.'
   },
   {
     number: '02',
     title: '¿Por qué dejar el cuaderno de papel?',
-    description: 'El papel se moja, se pierde y las sumas a mano fallan. Hasta un 30% del fiado anotado en cuaderno nunca llega a cobrarse y cada cobro termina en discusión.'
+    description:
+      'El papel se moja, se extravía y las sumas manuales generan errores. Con Fiamas cada fiado queda con fecha, hora y detalle de productos, evitando discusiones y pérdidas silenciosas cada mes.'
   },
   {
     number: '03',
-    title: '¿Qué ganas al usar Fiamas?',
-    description: 'Saldos al instante, comprobantes por WhatsApp, límites de crédito por cliente y respaldo en la nube aunque pierdas o cambies tu celular.'
+    title: '¿Qué herramientas incluye para tu tienda?',
+    description:
+      'Vouchers PNG y cobros por WhatsApp en 3 tonos, límites de crédito y Ranking de Scoring (0 a 100), gestión multi-tienda, código QR propio, reportes PDF con gráficas y operación offline.'
   },
   {
     number: '04',
-    title: '¿Quién puede usarlo?',
-    description: 'Bodegas, minimarkets, abarrotes y cualquier negocio que fíe a sus vecinos. Tus clientes no necesitan instalar nada para recibir su estado de cuenta.'
+    title: '¿Cómo participan tus clientes?',
+    description:
+      'Reciben sus vouchers y recordatorios directo en WhatsApp sin instalar nada. Además, pueden descargar Fiamas Clientes en su celular, escanear el QR de tu bodega y ver en vivo sus fiados, límite, score y comprobantes.'
   }
 ];

@@ -38,27 +38,27 @@ export const LegalModal: React.FC<LegalModalProps> = ({ isOpen, type, onClose })
             </div>
 
             <p>
-              Bienvenido a <strong>Fiamas</strong>. Al registrarte o descargar nuestra aplicación móvil y acceder a la plataforma web de administración, aceptas los siguientes términos de servicio diseñados para proteger tanto a comerciantes como a sus clientes fiadores.
+              Bienvenido a <strong>Fiamas</strong>. Al descargar, acceder o utilizar nuestras aplicaciones móviles (Fiamas Tendero y Fiamas Clientes), aceptas cumplir con los siguientes términos y condiciones diseñados para proteger tanto a comerciantes como a sus clientes.
             </p>
 
             <h4 className="text-sm font-bold text-slate-900 pt-2">1. Objeto del Ecosistema</h4>
             <p>
-              Fiamas es una herramienta de software como servicio (SaaS) que digitaliza y automatiza el registro de crédito informal ("fiados"), emisión de comprobantes digitales, control de límites de crédito y recordatorios de pago para comercios minoristas. Fiamas actúa como facilitador tecnológico y de registro, no como una entidad bancaria ni financiera prestamista.
+              Fiamas es una herramienta de gestión comercial para bodegas y pequeños negocios que permite registrar fiados, productos e inventario, controlar límites de crédito, vincular clientes con código QR, evaluar el score de pagador (0 a 100), exportar reportes en PDF y operar sin internet. Fiamas actúa únicamente como facilitador tecnológico de registro interno, no como entidad bancaria ni prestamista.
             </p>
 
-            <h4 className="text-sm font-bold text-slate-900 pt-2">2. Responsabilidad de la Información</h4>
+            <h4 className="text-sm font-bold text-slate-900 pt-2">2. Comprobantes y Validez Tributaria (SUNAT)</h4>
             <p>
-              El comerciante o tendero es responsable de la veracidad y exactitud de los montos, productos registrados y números telefónicos ingresados. Fiamas garantiza la persistencia, encriptación y custodia tecnológica de las bases de datos registradas.
+              Los vouchers, comprobantes de pago y reportes descargados en PDF son de uso estrictamente informativo y administrativo. <strong>Fiamas no emite comprobantes de pago ni facturas electrónicas válidas ante la SUNAT.</strong>
             </p>
 
-            <h4 className="text-sm font-bold text-slate-900 pt-2">3. Disponibilidad y Sincronización</h4>
+            <h4 className="text-sm font-bold text-slate-900 pt-2">3. Responsabilidad de los Datos y Uso Interno</h4>
             <p>
-              Fiamas opera bajo una arquitectura híbrida con soporte sin conexión (offline-first). Las anotaciones locales se sincronizarán con los servidores de Fiamas tan pronto el dispositivo cuente con conectividad.
+              Eres responsable de mantener la confidencialidad de tus credenciales y de la exactitud de los montos, productos y datos de clientes ingresados. Declaras contar con el consentimiento de tus clientes para registrar su contacto y saldos con fines informativos.
             </p>
 
-            <h4 className="text-sm font-bold text-slate-900 pt-2">4. Planes y Licenciamiento</h4>
+            <h4 className="text-sm font-bold text-slate-900 pt-2">4. Disponibilidad, Modo Offline y Función Premium</h4>
             <p>
-              El plan inicial gratuito otorga acceso a las funcionalidades esenciales de fiados. Los planes de mayor capacidad para múltiples sucursales o usuarios concurrentes se rigen bajo tarifas fijas mensuales sin comisiones sobre tus ventas.
+              Fiamas permite trabajar sin internet mediante almacenamiento local en tu dispositivo. La sincronización de respaldo en la nube forma parte de la función Premium. Para consultas o soporte puedes escribirnos a <a href="mailto:soporte@fiamas.com" className="text-[#1D9492] underline">soporte@fiamas.com</a>.
             </p>
           </div>
         ) : (

@@ -17,21 +17,21 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
   const steps: CarouselStep[] = [
     {
       number: '01',
-      title: 'Instala la app y regístrate en 1 minuto',
+      title: 'Instala la app y registra tu bodega',
       description:
-        'Descarga Fiamas gratis en tu celular Android o iPhone e ingresa tu DNI y número telefónico para recibir tu código SMS de activación.',
+        'Descarga Fiamas Tendero en Android o iPhone, registra tu DNI (8 dígitos), celular (9 dígitos), nombre y dirección de tu tienda (y RUC opcional) y valida con código SMS.',
       extra: (
         <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 text-center">
           <div className="bg-surface-yellow-soft p-3 rounded-xl border border-brand-primary/20">
-            <span className="text-[11px] text-ink-soft block">DNI del Titular</span>
+            <span className="text-[11px] text-ink-soft block">DNI (8 dígitos)</span>
             <span className="text-sm font-extrabold text-ink">45892103</span>
           </div>
           <div className="bg-surface-yellow-soft p-3 rounded-xl border border-brand-primary/20">
-            <span className="text-[11px] text-ink-soft block">Celular (Login)</span>
+            <span className="text-[11px] text-ink-soft block">Celular (Perú)</span>
             <span className="text-sm font-extrabold text-ink">+51 987 654 321</span>
           </div>
           <div className="bg-surface-yellow-soft p-3 rounded-xl border border-brand-primary/20">
-            <span className="text-[11px] text-ink-soft block">Código SMS</span>
+            <span className="text-[11px] text-ink-soft block">Código SMS OTP</span>
             <span className="text-sm font-extrabold text-brand-primary tracking-widest">4 8 2 9 1 0</span>
           </div>
         </div>
@@ -39,9 +39,9 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
     },
     {
       number: '02',
-      title: 'Configura tu tienda y catálogo de productos',
+      title: 'Organiza tu inventario y categorías',
       description:
-        'Crea el perfil de tu bodega para generar su código QR único y organiza tus productos por unidad o por peso (kilo) con lector de barras.',
+        'Crea categorías con colores e íconos, añade fotos a tus productos y regístralos por unidad o por peso (kg) usando el lector de códigos de barras.',
       extra: (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           <div className="p-3 bg-surface-cyan/45 rounded-xl border border-brand-primary/25 flex justify-between items-center">
@@ -63,16 +63,16 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
     },
     {
       number: '03',
-      title: 'Vincula a tus vecinos y asigna límites',
+      title: 'Vincula vecinos con QR y asigna límites',
       description:
-        'Agrega a tus clientes habituales con su celular o escaneando el QR de tu tienda, define su tope de crédito y consulta su semáforo de pago.',
+        'Exporta o comparte el código QR de tu tienda para vincular clientes al instante, define su límite de crédito y consulta su Ranking de Scoring (0–100).',
       extra: (
         <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
           <div className="p-3 bg-emerald-50 rounded-xl border border-emerald-200 flex items-center justify-between">
             <div>
               <span className="text-xs font-extrabold text-ink block">Doña Rosaura</span>
               <span className="text-[11px] text-emerald-700 font-bold flex items-center gap-1">
-                <QrCode className="w-3 h-3" /> Score 95/100 • Al día
+                <QrCode className="w-3 h-3" /> Score 95/100 • Top 1
               </span>
             </div>
             <span className="text-sm font-extrabold text-brand-primary">S/ 42.50</span>
@@ -93,7 +93,7 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
       number: '04',
       title: 'Despacha con escáner y cobra por WhatsApp',
       description:
-        'Anota cada compra fiada en 5 segundos y envía recibos claros o recordatorios cordiales al WhatsApp de tu cliente con un toque.',
+        'Anota fiados al instante, envía vouchers PNG con el logo de tu tienda en 3 tonos (Respetuoso, Firme o Urgente) y cobra pagos múltiples en Efectivo, Yape o Plin.',
       extra: (
         <div className="p-3.5 bg-slate-50 rounded-xl border border-slate-200 flex flex-col sm:flex-row items-center justify-between gap-3">
           <div className="flex items-center gap-2.5 text-xs font-bold text-ink">
@@ -101,27 +101,27 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
             <span>2.5 kg Arroz + 1 Aceite = Total fiado: S/ 19.00</span>
           </div>
           <span className="inline-flex items-center gap-1.5 text-xs font-extrabold bg-brand-primary text-white px-3 py-1 rounded-full">
-            <BellRing className="w-3.5 h-3.5" /> Recibo WhatsApp enviado
+            <BellRing className="w-3.5 h-3.5" /> Voucher WhatsApp (Respetuoso)
           </span>
         </div>
       )
     },
     {
       number: '05',
-      title: 'Controla tu caja, Yape/Plin y reportes',
+      title: 'Visualiza gráficas y exporta reportes PDF',
       description:
-        'Registra abonos parciales o totales en efectivo, Yape o Plin y revisa en tiempo real cuánto recuperaste en el mes.',
+        'Filtra tus resultados por hoy, semana, mes o histórico, descarga 5 reportes PDF desde tu celular y activa la sincronización en la nube (Premium).',
       extra: (
         <div className="grid grid-cols-2 gap-2.5 text-center">
           <div className="p-3 bg-emerald-50 border border-emerald-200 rounded-xl">
-            <span className="text-[11px] text-emerald-800 font-bold block">Total recuperado</span>
+            <span className="text-[11px] text-emerald-800 font-bold block">Cobros (Efectivo / Yape / Plin)</span>
             <span className="text-lg font-extrabold text-emerald-700">S/ 1,420.00</span>
           </div>
           <div className="p-3 bg-slate-50 border border-slate-200 rounded-xl">
             <span className="text-[11px] text-ink-soft font-bold block flex items-center justify-center gap-1">
-              <BarChart3 className="w-3.5 h-3.5 text-brand-primary" /> Por cobrar
+              <BarChart3 className="w-3.5 h-3.5 text-brand-primary" /> 5 Reportes PDF
             </span>
-            <span className="text-lg font-extrabold text-ink">S/ 345.50</span>
+            <span className="text-lg font-extrabold text-ink">Listos para exportar</span>
           </div>
         </div>
       )

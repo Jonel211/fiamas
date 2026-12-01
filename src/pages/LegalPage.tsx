@@ -46,22 +46,22 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
                 </div>
 
                 <p>
-                  El presente acuerdo regula el uso y acceso al sistema <strong>Fiamas</strong>, compuesto por la aplicación móvil y la plataforma web de gestión comercial para tiendas de abarrotes, bodegas y comercios minoristas.
+                  El presente acuerdo regula el uso y acceso al ecosistema <strong>Fiamas</strong>, compuesto por las aplicaciones móviles Fiamas Tendero y Fiamas Clientes (Android e iOS) para bodegas, abarrotes y comercios minoristas.
                 </p>
 
                 <h2 className="text-lg font-bold text-slate-900 pt-3">1. Naturaleza de la Solución</h2>
                 <p>
-                  Fiamas es un software de registro contable y administrativo para crédito informal ("fiados"). La plataforma permite registrar clientes, fijar límites de endeudamiento prudencial, registrar abonos y generar comprobantes digitales. Fiamas no otorga créditos financieros directos ni actúa como intermediario de cobranza coactiva.
+                  Fiamas es una herramienta de control interno para crédito informal ("fiados"), gestión de inventario, vinculación por código QR, score de pagador (0 a 100), recordatorios por WhatsApp y reportes en PDF. Fiamas no otorga créditos financieros ni actúa como entidad bancaria.
                 </p>
 
-                <h2 className="text-lg font-bold text-slate-900 pt-3">2. Privacidad de los Registros del Tendero</h2>
+                <h2 className="text-lg font-bold text-slate-900 pt-3">2. Comprobantes y SUNAT</h2>
                 <p>
-                  Cada comercio es el titular exclusivo de su libreta digital. Fiamas no comercializa ni comparte la lista de deudores o fiados con terceros o entidades crediticias.
+                  Los vouchers visuales, comprobantes de pago y reportes en PDF son únicamente de uso informativo y administrativo. <strong>Fiamas no emite boletas ni facturas electrónicas válidas ante la SUNAT.</strong>
                 </p>
 
-                <h2 className="text-lg font-bold text-slate-900 pt-3">3. Uso Aceptable</h2>
+                <h2 className="text-lg font-bold text-slate-900 pt-3">3. Privacidad y Uso Aceptable</h2>
                 <p>
-                  El usuario se compromete a ingresar información veraz y utilizar los canales de notificación por WhatsApp de manera respetuosa y con el consentimiento previo de sus clientes.
+                  Cada comercio es titular exclusivo de sus registros. El usuario se compromete a ingresar información veraz y utilizar los recordatorios por WhatsApp con el consentimiento previo de sus clientes. Dudas o soporte: <a href="mailto:soporte@fiamas.com" className="text-[#1D9492] underline">soporte@fiamas.com</a>.
                 </p>
               </>
             ) : (
@@ -92,9 +92,9 @@ export const LegalPage: React.FC<LegalPageProps> = ({ type }) => {
                   Implementamos encriptación de datos en tránsito y en reposo, contraseñas hasheadas con bcrypt, tokens JWT de corta duración y bases de datos en la nube con respaldos automáticos diarios.
                 </p>
 
-                <h2 className="text-lg font-bold text-slate-900 pt-3">3. Derechos ARCO</h2>
+                <h2 className="text-lg font-bold text-slate-900 pt-3">3. Derechos y Eliminación de Cuenta</h2>
                 <p>
-                  Puedes ejercer tus derechos de acceso, rectificación, cancelación u oposición enviando un correo a <a href="mailto:privacidad@fiamas.com" className="text-[#1D9492] underline">privacidad@fiamas.com</a>.
+                  Conservamos tus datos mientras tu cuenta esté activa. Si decides eliminar tu cuenta, toda la información asociada será borrada definitivamente. Puedes ejercer tus derechos de acceso, rectificación o eliminación desde tu perfil en la app o escribiendo a <a href="mailto:soporte@fiamas.com" className="text-[#1D9492] underline">soporte@fiamas.com</a>.
                 </p>
               </>
             )}
