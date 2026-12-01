@@ -1,6 +1,6 @@
 import React from 'react';
 import { Mail, Phone, MessageCircle, Clock, ShieldCheck } from 'lucide-react';
-import supportIcon from '../../assets/icons/support.png';
+import supportIcon from '../../assets/icons/users/support.png';
 import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 
 export const ContactSupport: React.FC = () => {

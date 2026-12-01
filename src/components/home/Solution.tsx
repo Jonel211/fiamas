@@ -5,12 +5,12 @@ import tenderoCardImg from '../../assets/images/card-tenderos.png';
 import tenderoPhoto from '../../assets/images/tendero.jpg';
 import panelDarkBg from '../../assets/images/panel-bg-dark.jpg';
 import panelLightBg from '../../assets/images/panel-bg-light.jpg';
-import logoWhite from '../../assets/icons/logo.png';
-import plinIcon from '../../assets/icons/PLIN.png';
-import barcodeIcon from '../../assets/icons/barcode-scan.png';
-import backupsIcon from '../../assets/icons/backups.png';
-import notificationIcon from '../../assets/icons/notification.png';
-import customerIcon from '../../assets/icons/customer.png';
+import logoWhite from '../../assets/icons/brand/logo.png';
+import plinIcon from '../../assets/icons/stores/plin.png';
+import barcodeIcon from '../../assets/icons/features/barcode-scan.png';
+import backupsIcon from '../../assets/icons/features/backups.png';
+import notificationIcon from '../../assets/icons/features/notification.png';
+import customerIcon from '../../assets/icons/users/customer.png';
 
 interface SolutionProps {
   onOpenDownload?: () => void;
@@ -419,9 +419,8 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
               key={s.id}
               onClick={() => setSlideIdx(i)}
               aria-label={`Ir al banner ${i + 1}`}
-              className={`h-3 rounded-full transition-all cursor-pointer ${
-                i === slideIdx ? 'w-10 bg-brand-primary' : 'w-3 bg-brand-primary/35 hover:bg-brand-primary/60'
-              }`}
+              className={`h-3 rounded-full transition-all cursor-pointer ${i === slideIdx ? 'w-10 bg-brand-primary' : 'w-3 bg-brand-primary/35 hover:bg-brand-primary/60'
+                }`}
             />
           ))}
         </div>

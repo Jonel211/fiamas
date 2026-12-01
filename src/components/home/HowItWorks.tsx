@@ -4,10 +4,10 @@ import { StepCarousel, CarouselStep } from './StepCarousel.tsx';
 import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import tiendaImg from '../../assets/images/tienda.png';
 import cardTiendasImg from '../../assets/images/card-tiendas.png';
-import gearsIcon from '../../assets/icons/gears.png';
-import homeIcon from '../../assets/icons/home.png';
-import loadingIcon from '../../assets/icons/loading.png';
-import menuIcon from '../../assets/icons/menu.png';
+import gearsIcon from '../../assets/icons/features/gears.png';
+import homeIcon from '../../assets/icons/features/home.png';
+import loadingIcon from '../../assets/icons/features/loading.png';
+import menuIcon from '../../assets/icons/features/menu.png';
 
 interface HowItWorksProps {
   onOpenDownload: () => void;
