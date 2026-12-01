@@ -1,6 +1,7 @@
 import React from 'react';
 import { QrCode, ScanBarcode, BarChart3, ShieldCheck, BellRing, CheckCircle2 } from 'lucide-react';
 import { StepCarousel, CarouselStep } from './StepCarousel.tsx';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import tiendaImg from '../../assets/images/tienda.png';
 import cardTiendasImg from '../../assets/images/card-tiendas.png';
 import gearsIcon from '../../assets/icons/gears.png';
@@ -145,23 +146,27 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
         />
 
         {/* Tarjeta blanca introductoria */}
-        <div className="fm-card max-w-[1280px] mx-auto px-6 sm:px-12 py-7 sm:py-8 text-center">
-          <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
-            Poner en marcha <strong>Fiamas en tu tienda</strong> toma menos de 3 minutos. Sigue estos{' '}
-            <strong>5 pasos sencillos</strong> para digitalizar tu libreta de fiados y empezar a cobrar a tiempo.
-          </p>
-        </div>
+        <ScrollReveal variant="up">
+          <div className="fm-card max-w-[1280px] mx-auto px-6 sm:px-12 py-7 sm:py-8 text-center">
+            <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
+              Poner en marcha <strong>Fiamas en tu tienda</strong> toma menos de 3 minutos. Sigue estos{' '}
+              <strong>5 pasos sencillos</strong> para digitalizar tu libreta de fiados y empezar a cobrar a tiempo.
+            </p>
+          </div>
+        </ScrollReveal>
 
         {/* Carrusel interactivo 01 - 05 */}
-        <StepCarousel
-          steps={steps}
-          image={tiendaImg}
-          imageAlt="Cómo funciona Fiamas en tu bodega"
-          imageClassName="w-[44%] -right-6 xl:-right-10 translate-y-6"
-        />
+        <ScrollReveal variant="zoom" delay={90}>
+          <StepCarousel
+            steps={steps}
+            image={tiendaImg}
+            imageAlt="Cómo funciona Fiamas en tu bodega"
+            imageClassName="w-[44%] -right-6 xl:-right-10 translate-y-6"
+          />
+        </ScrollReveal>
 
         {/* Banner intermedio de acción */}
-        <div className="max-w-[1040px] mx-auto">
+        <ScrollReveal variant="up" className="max-w-[1040px] mx-auto">
           <div className="bg-surface-yellow-soft rounded-[28px] sm:rounded-[34px] px-6 sm:px-12 py-8 sm:py-10 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-[0_10px_30px_rgba(0,0,0,0.05)]">
             <div className="flex items-center gap-5">
               <img
@@ -191,7 +196,7 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
               </button>
             </div>
           </div>
-        </div>
+        </ScrollReveal>
       </div>
     </section>
   );

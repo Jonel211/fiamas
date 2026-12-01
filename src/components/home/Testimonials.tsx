@@ -1,6 +1,7 @@
 import React from 'react';
 import { Star, MapPin } from 'lucide-react';
 import { TESTIMONIALS } from '../../data/landingData.ts';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 
 const CARD_SURFACES = ['bg-surface-orange', 'bg-surface-cyan', 'bg-surface-pink'];
 
@@ -8,23 +9,25 @@ export const Testimonials: React.FC = () => {
   return (
     <section className="py-16 sm:py-20 bg-white text-ink">
       <div className="max-w-[1620px] mx-auto px-4 sm:px-8 lg:px-12">
-        <div className="text-center max-w-4xl mx-auto mb-12 sm:mb-16">
-          <h2 className="fm-title">
-            Experiencias reales de comerciantes con Fiamas
-          </h2>
-          <p className="text-base sm:text-xl text-ink-soft mt-3">
-            Bodegas y tiendas de barrio que dejaron el cuaderno y hoy cobran a tiempo sin perder la amistad.
-          </p>
-        </div>
+        <ScrollReveal variant="up">
+          <div className="text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+            <h2 className="fm-title">
+              Experiencias reales de comerciantes con Fiamas
+            </h2>
+            <p className="text-base sm:text-xl text-ink-soft mt-3">
+              Bodegas y tiendas de barrio que dejaron el cuaderno y hoy cobran a tiempo sin perder la amistad.
+            </p>
+          </div>
+        </ScrollReveal>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 sm:gap-8">
           {TESTIMONIALS.map((t, idx) => {
             const surfaceClass = CARD_SURFACES[idx % CARD_SURFACES.length];
 
             return (
+              <ScrollReveal key={t.id} variant="up" delay={idx * 110} className="h-full">
               <div
-                key={t.id}
-                className={`rounded-[28px] overflow-hidden ${surfaceClass} p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]`}
+                className={`h-full rounded-[28px] overflow-hidden ${surfaceClass} p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]`}
               >
                 <div>
                   <div className="flex items-center justify-between gap-2 mb-4">
@@ -62,6 +65,7 @@ export const Testimonials: React.FC = () => {
                   </div>
                 </div>
               </div>
+              </ScrollReveal>
             );
           })}
         </div>

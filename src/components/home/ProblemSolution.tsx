@@ -1,5 +1,6 @@
 import React from 'react';
 import { StepCarousel } from './StepCarousel.tsx';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import { INTRO_STEPS } from '../../data/landingData.ts';
 import tiendaImg from '../../assets/images/tienda.png';
 import billeteIcon from '../../assets/icons/billete.png';
@@ -27,23 +28,25 @@ export const ProblemSolution: React.FC = () => {
       />
 
       {/* Texto introductorio */}
-      <div className="fm-card max-w-[1380px] mx-auto px-6 sm:px-12 py-7 sm:py-8 text-center">
-        <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
-          Con <strong>Fiamas</strong> podrás digitalizar el <strong>fiado de tu bodega</strong>, conocer el saldo de cada
-          cliente al instante y cobrar sin incomodidades. Descubre qué es, cómo funciona y por qué es{' '}
-          <strong>la mejor forma de dejar el cuaderno</strong> en simples pasos.
-        </p>
-      </div>
+      <ScrollReveal variant="up">
+        <div className="fm-card max-w-[1380px] mx-auto px-6 sm:px-12 py-7 sm:py-8 text-center">
+          <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
+            Con <strong>Fiamas</strong> podrás digitalizar el <strong>fiado de tu bodega</strong>, conocer el saldo de cada
+            cliente al instante y cobrar sin incomodidades. Descubre qué es, cómo funciona y por qué es{' '}
+            <strong>la mejor forma de dejar el cuaderno</strong> en simples pasos.
+          </p>
+        </div>
+      </ScrollReveal>
 
       {/* Carrusel de preguntas clave */}
-      <div className="mt-16 sm:mt-24">
+      <ScrollReveal variant="zoom" delay={90} className="mt-16 sm:mt-24">
         <StepCarousel
           steps={INTRO_STEPS}
           image={tiendaImg}
           imageAlt="Bodega atendida con Fiamas"
           imageClassName="w-[44%] -right-6 xl:-right-10 translate-y-6"
         />
-      </div>
+      </ScrollReveal>
     </div>
   );
 };
