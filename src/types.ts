@@ -1,9 +1,3 @@
-export interface NavItem {
-  label: string;
-  href: string;
-  isAction?: boolean;
-}
-
 export interface ClientData {
   id: string;
   name: string;
@@ -47,26 +41,8 @@ export interface FaqItem {
   category: 'general' | 'seguridad' | 'clientes' | 'costos';
 }
 
-export interface BenefitItem {
-  id: string;
-  icon: string;
-  title: string;
-  description: string;
-  highlight: string;
-  metric: string;
-}
-
-export interface FeatureItem {
-  id: string;
-  icon: string;
-  title: string;
-  description: string;
-  tag: string;
-}
-
 export interface StepSlide {
   number: string;
   title: string;
   description: string;
 }
-

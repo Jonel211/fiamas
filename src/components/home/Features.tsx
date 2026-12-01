@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import cardTiendasImg from '../../assets/images/card-tiendas.png';
 import cardTenderosImg from '../../assets/images/card-tenderos.png';
@@ -19,8 +19,6 @@ interface FeaturesProps {
 }
 
 export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
-  const [selectedFeature, setSelectedFeature] = useState<string | null>(null);
-
   return (
     <section id="herramientas" className="py-16 sm:py-24 bg-white text-ink relative scroll-mt-20">
       {/* Anclas de compatibilidad con enlaces del navbar */}
@@ -72,7 +70,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
                 <div className="pt-5">
                   <button
-                    onClick={() => onOpenDownload ? onOpenDownload() : setSelectedFeature('veloz')}
+                    onClick={onOpenDownload}
                     className="fm-btn py-3 px-8 text-sm sm:text-base"
                   >
                     Conoce más
@@ -119,7 +117,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
                 <div className="pt-5">
                   <button
-                    onClick={() => onOpenDownload ? onOpenDownload() : setSelectedFeature('whatsapp')}
+                    onClick={onOpenDownload}
                     className="fm-btn py-3 px-8 text-sm sm:text-base"
                   >
                     Conoce más
@@ -146,7 +144,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
                 <div className="pt-5">
                   <button
-                    onClick={() => onOpenDownload ? onOpenDownload() : setSelectedFeature('limites')}
+                    onClick={onOpenDownload}
                     className="fm-btn py-3 px-8 text-sm sm:text-base"
                   >
                     Conoce más
@@ -190,7 +188,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
                 <div className="pt-5">
                   <button
-                    onClick={() => onOpenDownload ? onOpenDownload() : setSelectedFeature('offline')}
+                    onClick={onOpenDownload}
                     className="fm-btn py-3 px-8 text-sm sm:text-base"
                   >
                     Conoce más
@@ -240,7 +238,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
                 <div className="pt-6">
                   <button
-                    onClick={() => onOpenDownload ? onOpenDownload() : setSelectedFeature('caja')}
+                    onClick={onOpenDownload}
                     className="fm-btn py-3 px-8 text-sm sm:text-base"
                   >
                     Conoce más
@@ -273,7 +271,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
                 <div className="pt-6">
                   <button
-                    onClick={() => onOpenDownload ? onOpenDownload() : setSelectedFeature('panel')}
+                    onClick={onOpenDownload}
                     className="fm-btn py-3 px-8 text-sm sm:text-base"
                   >
                     Conoce más
@@ -301,10 +299,6 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
           </div>
         </div>
       </div>
-
-      {selectedFeature && (
-        <div className="sr-only">{selectedFeature}</div>
-      )}
     </section>
   );
 };
