@@ -9,15 +9,33 @@ function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    const scrollToElementWithOffset = (targetId: string, delay = 100) => {
+      setTimeout(() => {
+        const element = document.getElementById(targetId);
+        if (element) {
+          const offset = 80;
+          const bodyRect = document.body.getBoundingClientRect().top;
+          const elementRect = element.getBoundingClientRect().top;
+          const elementPosition = elementRect - bodyRect;
+          const offsetPosition = elementPosition - offset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      }, delay);
+    };
+
     if (hash) {
       const targetId = hash.replace('#', '');
-      const element = document.getElementById(targetId);
-      if (element) {
-        setTimeout(() => {
-          element.scrollIntoView({ behavior: 'smooth' });
-        }, 100);
-        return;
-      }
+      scrollToElementWithOffset(targetId, 100);
+      return;
+    }
+
+    if (pathname === '/solucion') {
+      scrollToElementWithOffset('solucion', 80);
+      return;
     }
 
     // Al navegar a /como-funciona o /ayuda, desplazarse suavemente hacia las secciones correspondientes,
