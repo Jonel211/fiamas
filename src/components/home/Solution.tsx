@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { ChevronLeft, ChevronRight, Smartphone, WifiOff, ShieldCheck, BarChart3 } from 'lucide-react';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import tenderoCardImg from '../../assets/images/card-tenderos.png';
 import tenderoPhoto from '../../assets/images/tendero.jpg';
 import panelDarkBg from '../../assets/images/panel-bg-dark.jpg';
@@ -117,7 +118,7 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
   return (
     <div id="beneficios-mostrador" className="mt-10 sm:mt-14 space-y-20 sm:space-y-28 scroll-mt-24">
       {/* 1. Banner intermedio: ¿Listo para dejar el cuaderno? */}
-      <div className="relative max-w-[1040px] mx-auto pt-6 pb-4">
+      <ScrollReveal variant="up" className="relative max-w-[1040px] mx-auto pt-6 pb-4">
         <div className="bg-surface-yellow-soft rounded-[28px] sm:rounded-[34px] px-6 sm:px-12 py-8 sm:py-10 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-[0_10px_30px_rgba(0,0,0,0.05)]">
           {/* Composición visual izquierda: celular inclinado + cartel + tendero */}
           <div className="relative flex items-center justify-center lg:w-[46%] min-h-[210px] sm:min-h-[230px]">
@@ -176,20 +177,20 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
             </div>
           </div>
         </div>
-      </div>
+      </ScrollReveal>
 
       {/* 2. Diagrama radial: Un buen negocio es tener grandes beneficios */}
       <div className="relative max-w-[1360px] mx-auto pt-4 pb-6">
         {/* Título superior izquierdo + tarjeta superior derecha */}
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
-          <div className="lg:col-span-5">
+          <ScrollReveal variant="left" className="lg:col-span-5">
             <h2 className="fm-title text-left text-[34px] sm:text-[46px] lg:text-[52px] leading-[1.08]">
               Un buen negocio es tener grandes beneficios en tu Bodega
             </h2>
-          </div>
+          </ScrollReveal>
 
           {/* Imagen circular central en desktop */}
-          <div className="lg:col-span-3 flex justify-center">
+          <ScrollReveal variant="zoom" delay={80} className="lg:col-span-3 flex justify-center">
             <div className="relative">
               {/* Anillo decorativo exterior con arcos */}
               <div className="hidden lg:block absolute -inset-7 rounded-full border-2 border-dashed border-ink/40 pointer-events-none" />
@@ -201,72 +202,78 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
                 />
               </div>
             </div>
-          </div>
+          </ScrollReveal>
 
           {/* Tarjeta superior derecha: Comunidad Fiamas */}
-          <div className="lg:col-span-4 flex items-center gap-4">
-            <div className="hidden sm:flex w-16 h-16 rounded-full bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 shadow-sm">
-              <img src={customerIcon} alt="" className="w-9 h-9 object-contain" />
+          <ScrollReveal variant="right" delay={140} className="lg:col-span-4">
+            <div className="flex items-center gap-4">
+              <div className="hidden sm:flex w-16 h-16 rounded-full bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 shadow-sm">
+                <img src={customerIcon} alt="" className="w-9 h-9 object-contain" />
+              </div>
+              <div className="relative fm-card p-6 sm:p-7 text-center flex-1">
+                <span className="hidden sm:block absolute -left-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-r-[12px] border-r-white" />
+                <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px]">
+                  App para Clientes
+                </h3>
+                <p className="mt-2 text-sm sm:text-base text-ink-soft leading-relaxed">
+                  Tus vecinos consultan su saldo, compras fiadas y abonos desde su celular con total transparencia.
+                </p>
+                <button onClick={onOpenDownload} className="fm-btn mt-4 py-2.5 px-7 text-sm">
+                  Conoce más
+                </button>
+              </div>
             </div>
-            <div className="relative fm-card p-6 sm:p-7 text-center flex-1">
-              <span className="hidden sm:block absolute -left-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-r-[12px] border-r-white" />
-              <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px]">
-                App para Clientes
-              </h3>
-              <p className="mt-2 text-sm sm:text-base text-ink-soft leading-relaxed">
-                Tus vecinos consultan su saldo, compras fiadas y abonos desde su celular con total transparencia.
-              </p>
-              <button onClick={onOpenDownload} className="fm-btn mt-4 py-2.5 px-7 text-sm">
-                Conoce más
-              </button>
-            </div>
-          </div>
+          </ScrollReveal>
         </div>
 
         {/* Fila media e inferior de tarjetas alrededor del círculo */}
         <div className="mt-8 lg:mt-6 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Tarjeta izquierda */}
-          <div className="lg:col-span-5 flex items-center gap-4">
-            <div className="relative fm-card p-6 sm:p-8 text-center flex-1">
-              <span className="hidden lg:block absolute -right-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-l-[12px] border-l-white" />
-              <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
-                ¡Recibos y cobros por WhatsApp al instante!
-              </h3>
-              <p className="mt-3 text-sm sm:text-base text-ink-soft leading-relaxed">
-                Envía comprobantes detallados con fecha y productos. Cuentas claras conservan la amistad y la clientela.
-              </p>
+          <ScrollReveal variant="left" className="lg:col-span-5">
+            <div className="flex items-center gap-4">
+              <div className="relative fm-card p-6 sm:p-8 text-center flex-1">
+                <span className="hidden lg:block absolute -right-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-l-[12px] border-l-white" />
+                <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
+                  ¡Recibos y cobros por WhatsApp al instante!
+                </h3>
+                <p className="mt-3 text-sm sm:text-base text-ink-soft leading-relaxed">
+                  Envía comprobantes detallados con fecha y productos. Cuentas claras conservan la amistad y la clientela.
+                </p>
+              </div>
+              <div className="hidden lg:flex w-16 h-16 rounded-2xl bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 rotate-[-8deg] shadow-sm">
+                <span className="font-display font-extrabold text-brand-primary text-sm">WA</span>
+              </div>
             </div>
-            <div className="hidden lg:flex w-16 h-16 rounded-2xl bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 rotate-[-8deg] shadow-sm">
-              <span className="font-display font-extrabold text-brand-primary text-sm">WA</span>
-            </div>
-          </div>
+          </ScrollReveal>
 
           {/* Espacio central con icono inferior */}
-          <div className="lg:col-span-2 flex flex-col items-center justify-center">
+          <ScrollReveal variant="zoom" delay={80} className="lg:col-span-2 flex flex-col items-center justify-center">
             <div className="hidden lg:flex w-16 h-16 rounded-2xl bg-surface-yellow border-[3px] border-ink items-center justify-center shadow-sm">
               <img src={barcodeIcon} alt="" className="w-9 h-9 object-contain" />
             </div>
-          </div>
+          </ScrollReveal>
 
           {/* Tarjeta derecha */}
-          <div className="lg:col-span-5 flex items-center gap-4">
-            <div className="hidden lg:flex w-16 h-16 rounded-full bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 shadow-sm">
-              <ShieldCheck className="w-8 h-8 text-brand-primary stroke-[2.2]" />
+          <ScrollReveal variant="right" delay={120} className="lg:col-span-5">
+            <div className="flex items-center gap-4">
+              <div className="hidden lg:flex w-16 h-16 rounded-full bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 shadow-sm">
+                <ShieldCheck className="w-8 h-8 text-brand-primary stroke-[2.2]" />
+              </div>
+              <div className="relative fm-card p-6 sm:p-8 text-center flex-1">
+                <span className="hidden lg:block absolute -left-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-r-[12px] border-r-white" />
+                <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
+                  Funciona 100% sin internet en tu local
+                </h3>
+                <p className="mt-3 text-sm sm:text-base text-ink-soft leading-relaxed">
+                  Sigue despachando aunque se corte la señal. Todo se sincroniza en la nube apenas vuelve la conexión.
+                </p>
+              </div>
             </div>
-            <div className="relative fm-card p-6 sm:p-8 text-center flex-1">
-              <span className="hidden lg:block absolute -left-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-r-[12px] border-r-white" />
-              <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
-                Funciona 100% sin internet en tu local
-              </h3>
-              <p className="mt-3 text-sm sm:text-base text-ink-soft leading-relaxed">
-                Sigue despachando aunque se corte la señal. Todo se sincroniza en la nube apenas vuelve la conexión.
-              </p>
-            </div>
-          </div>
+          </ScrollReveal>
         </div>
 
         {/* Tarjeta inferior centrada */}
-        <div className="mt-8 max-w-md mx-auto">
+        <ScrollReveal variant="up" delay={100} className="mt-8 max-w-md mx-auto">
           <div className="relative fm-card p-6 sm:p-7 text-center">
             <span className="hidden lg:block absolute -top-3 left-1/2 -translate-x-1/2 w-0 h-0 border-x-[10px] border-x-transparent border-b-[12px] border-b-white" />
             <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
@@ -276,11 +283,11 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
               Asigna un tope de crédito prudente y recibe alertas antes de sobreendeudar.
             </p>
           </div>
-        </div>
+        </ScrollReveal>
       </div>
 
       {/* 3. Banner carrusel oscuro con tarjeta de métricas */}
-      <div className="relative max-w-[1360px] mx-auto">
+      <ScrollReveal variant="zoom" className="relative max-w-[1360px] mx-auto">
         <div className="relative rounded-[28px] sm:rounded-[36px] overflow-hidden shadow-2xl min-h-[400px] sm:min-h-[430px] flex items-center">
           {/* Imagen de fondo con overlay oscuro */}
           <img
@@ -415,7 +422,7 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
             />
           ))}
         </div>
-      </div>
+      </ScrollReveal>
     </div>
   );
 };

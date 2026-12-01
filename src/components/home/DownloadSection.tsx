@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Smartphone, ChevronDown, ChevronUp, CheckCircle2, ArrowLeft, ArrowRight } from 'lucide-react';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import playStoreIcon from '../../assets/icons/play-store.png';
 import appStoreIcon from '../../assets/icons/app-store.png';
 import tenderoAvatarIcon from '../../assets/icons/tendero.png';
@@ -104,9 +105,11 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
       {/* 1. Contenedor rosa con las 3 tarjetas de descarga*/}
       <section className="fm-section">
         <div className="fm-container bg-surface-pink">
-          <h2 className="fm-title text-center max-w-4xl mx-auto mb-12 sm:mb-16">
-            Conoce las aplicaciones Fiamas + Panel de Control
-          </h2>
+          <ScrollReveal variant="up">
+            <h2 className="fm-title text-center max-w-4xl mx-auto mb-12 sm:mb-16">
+              Conoce las aplicaciones Fiamas + Panel de Control
+            </h2>
+          </ScrollReveal>
 
           <div className="relative max-w-[1280px] mx-auto">
             {/* Flechas decorativas laterales en desktop */}
@@ -128,14 +131,14 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
             </button>
 
             <div className="grid grid-cols-1 md:grid-cols-3 gap-7 lg:gap-9 items-stretch">
-              {APP_CARDS.map((card) => {
+              {APP_CARDS.map((card, idx) => {
                 const isExpanded = expandedId === card.id;
                 const isDownloaded = downloadSuccess === card.id;
 
                 return (
+                  <ScrollReveal key={card.id} variant="up" delay={idx * 110} className="h-full">
                   <div
-                    key={card.id}
-                    className="bg-white rounded-[26px] shadow-[0_12px_34px_rgba(0,0,0,0.08)] overflow-hidden flex flex-col justify-between"
+                    className="h-full bg-white rounded-[26px] shadow-[0_12px_34px_rgba(0,0,0,0.08)] overflow-hidden flex flex-col justify-between"
                   >
                     {/* Cabecera superior con etiqueta naranja */}
                     <div>
@@ -230,6 +233,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
                       </button>
                     </div>
                   </div>
+                  </ScrollReveal>
                 );
               })}
             </div>
@@ -246,6 +250,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
 
       {/* 2. Banner de ancho completo color #1D9492*/}
       <section className="bg-brand-primary text-white overflow-hidden mt-8">
+        <ScrollReveal variant="up">
         <div className="max-w-[1620px] mx-auto px-6 sm:px-12 lg:px-20 py-12 sm:py-16 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Texto + botón blanco */}
           <div className="lg:col-span-5 space-y-4 text-center lg:text-left">
@@ -294,6 +299,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
             />
           </div>
         </div>
+        </ScrollReveal>
       </section>
     </div>
   );

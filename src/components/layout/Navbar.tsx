@@ -38,6 +38,22 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
     return () => document.removeEventListener('mousedown', handleClickOutside);
   }, []);
 
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      const offset = 80;
+      const bodyRect = document.body.getBoundingClientRect().top;
+      const elementRect = element.getBoundingClientRect().top;
+      const elementPosition = elementRect - bodyRect;
+      const offsetPosition = elementPosition - offset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
+    }
+  };
+
   const handleSectionNav = (e: React.MouseEvent, sectionId: string) => {
     e.preventDefault();
     setProductDropdownOpen(false);
@@ -47,21 +63,32 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
     const isHomeRoute = ['/', '/solucion', '/beneficios', '/caracteristicas', '/herramientas'].includes(location.pathname);
 
     if (isHomeRoute) {
-      const element = document.getElementById(sectionId);
-      if (element) {
-        const offset = 80;
-        const bodyRect = document.body.getBoundingClientRect().top;
-        const elementRect = element.getBoundingClientRect().top;
-        const elementPosition = elementRect - bodyRect;
-        const offsetPosition = elementPosition - offset;
-
-        window.scrollTo({
-          top: offsetPosition,
-          behavior: 'smooth'
-        });
-      }
+      scrollToSection(sectionId);
     } else {
       navigate('/#' + sectionId);
+    }
+  };
+
+  const handleHowItWorksNav = (e: React.MouseEvent) => {
+    setProductDropdownOpen(false);
+    setHelpDropdownOpen(false);
+    setMobileMenuOpen(false);
+
+    if (isHowItWorksActive) {
+      e.preventDefault();
+      scrollToSection('como-funciona');
+    }
+  };
+
+  const handleHelpNav = (e: React.MouseEvent, targetHash?: string) => {
+    setProductDropdownOpen(false);
+    setHelpDropdownOpen(false);
+    setMobileMenuOpen(false);
+
+    const isOnHelpPage = ['/ayuda', '/soporte', '/faq', '/contacto'].includes(location.pathname);
+    if (isOnHelpPage) {
+      e.preventDefault();
+      scrollToSection(targetHash || 'faq');
     }
   };
 
@@ -141,6 +168,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
             {/* 2. CÓMO FUNCIONA (Ruta separada: /como-funciona) */}
             <Link
               to="/como-funciona"
+              onClick={handleHowItWorksNav}
               className={`py-2 text-[16px] font-bold transition-colors cursor-pointer ${isHowItWorksActive
                 ? 'text-[#1D9492] border-b-2 border-[#1D9492]'
                 : 'text-[#000000] hover:text-[#1D9492]'
@@ -169,21 +197,21 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
                 <div className="absolute top-full left-0 mt-2 w-56 bg-white rounded-none p-2 border border-slate-200 shadow-lg animate-in fade-in duration-150">
                   <Link
                     to="/ayuda#faq"
-                    onClick={() => setHelpDropdownOpen(false)}
+                    onClick={(e) => handleHelpNav(e, 'faq')}
                     className="block px-3 py-2 text-[16px] font-bold text-[#000000] hover:text-[#1D9492] hover:bg-slate-50 transition-colors"
                   >
                     Preguntas frecuentes
                   </Link>
                   <Link
                     to="/ayuda#soporte"
-                    onClick={() => setHelpDropdownOpen(false)}
+                    onClick={(e) => handleHelpNav(e, 'soporte')}
                     className="block px-3 py-2 text-[16px] font-bold text-[#000000] hover:text-[#1D9492] hover:bg-slate-50 transition-colors"
                   >
                     Soporte
                   </Link>
                   <Link
                     to="/ayuda#atencion-directa"
-                    onClick={() => setHelpDropdownOpen(false)}
+                    onClick={(e) => handleHelpNav(e, 'atencion-directa')}
                     className="block px-3 py-2 text-[16px] font-bold text-[#000000] hover:text-[#1D9492] hover:bg-slate-50 transition-colors"
                   >
                     Atención directa
@@ -263,7 +291,7 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
           {/* Cómo Funciona */}
           <Link
             to="/como-funciona"
-            onClick={() => setMobileMenuOpen(false)}
+            onClick={handleHowItWorksNav}
             className={`block py-2.5 text-[16px] font-bold transition-colors ${isHowItWorksActive ? 'text-[#1D9492]' : 'text-[#000000] hover:text-[#1D9492]'
               }`}
           >
@@ -283,28 +311,28 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
               <div className="pl-3 space-y-1 pb-2">
                 <Link
                   to="/ayuda"
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => handleHelpNav(e, 'faq')}
                   className="block py-2 text-[16px] font-bold text-[#000000] hover:text-[#1D9492] transition-colors"
                 >
                   Centro de Ayuda
                 </Link>
                 <Link
                   to="/ayuda#faq"
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => handleHelpNav(e, 'faq')}
                   className="block py-2 text-[16px] font-bold text-[#000000] hover:text-[#1D9492] transition-colors"
                 >
                   Preguntas frecuentes
                 </Link>
                 <Link
                   to="/ayuda#soporte"
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => handleHelpNav(e, 'soporte')}
                   className="block py-2 text-[16px] font-bold text-[#000000] hover:text-[#1D9492] transition-colors"
                 >
                   Soporte
                 </Link>
                 <Link
                   to="/ayuda#atencion-directa"
-                  onClick={() => setMobileMenuOpen(false)}
+                  onClick={(e) => handleHelpNav(e, 'atencion-directa')}
                   className="block py-2 text-[16px] font-bold text-[#000000] hover:text-[#1D9492] transition-colors"
                 >
                   Atención directa

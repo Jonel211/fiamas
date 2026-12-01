@@ -38,20 +38,25 @@ function ScrollToTop() {
       return;
     }
 
-    // Al navegar a /como-funciona o /ayuda, desplazarse suavemente hacia las secciones correspondientes,
-    // permitiendo al usuario deslizar hacia arriba para ver el Hero
-    if (
-      pathname === '/como-funciona' ||
-      pathname === '/funcionalidad' ||
-      pathname === '/ayuda' ||
-      pathname === '/soporte'
-    ) {
-      setTimeout(() => {
-        const el = document.getElementById('contenido-secciones');
-        if (el) {
-          el.scrollIntoView({ behavior: 'smooth' });
-        }
-      }, 60);
+    // Al navegar a /como-funciona o /ayuda, desplazarse suavemente con la misma compensación
+    // que #solucion y #faq para respetar el encabezado fijo y poder deslizar hacia arriba al Hero
+    if (pathname === '/como-funciona' || pathname === '/funcionalidad') {
+      scrollToElementWithOffset('como-funciona', 80);
+      return;
+    }
+
+    if (pathname === '/ayuda' || pathname === '/faq') {
+      scrollToElementWithOffset('faq', 80);
+      return;
+    }
+
+    if (pathname === '/soporte') {
+      scrollToElementWithOffset('soporte', 80);
+      return;
+    }
+
+    if (pathname === '/contacto') {
+      scrollToElementWithOffset('atencion-directa', 80);
       return;
     }
 

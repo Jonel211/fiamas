@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { Send, CheckCircle2, ShieldCheck, Loader2 } from 'lucide-react';
 import cardTenderosImg from '../../assets/images/card-tenderos.png';
 import { apiRequest } from '../../services/api';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 
 // Mapeamos el 'reason' nuevo del formulario al 'type' que espera el backend.
 const REASON_TO_TYPE: Record<string, string> = {
@@ -151,7 +152,8 @@ export const DirectAttentionForm: React.FC = () => {
       <div className="fm-container bg-surface-cyan">
         <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Columna izquierda informativa con ilustración */}
-          <div className="lg:col-span-5 text-center lg:text-left space-y-4">
+          <ScrollReveal variant="left" className="lg:col-span-5">
+          <div className="text-center lg:text-left space-y-4">
             <span className="inline-block bg-brand-primary text-white text-xs font-extrabold uppercase px-4 py-1.5 rounded-full">
               Atención personalizada
             </span>
@@ -170,9 +172,10 @@ export const DirectAttentionForm: React.FC = () => {
               />
             </div>
           </div>
+          </ScrollReveal>
 
           {/* Columna derecha: tarjeta blanca del formulario */}
-          <div className="lg:col-span-7">
+          <ScrollReveal variant="right" delay={100} className="lg:col-span-7">
             <div className="fm-card p-6 sm:p-10">
               {sentSuccess ? (
                 <div className="p-6 text-center space-y-3">
@@ -329,7 +332,7 @@ export const DirectAttentionForm: React.FC = () => {
                 </form>
               )}
             </div>
-          </div>
+          </ScrollReveal>
         </div>
       </div>
     </section>

@@ -1,21 +1,25 @@
 import React from 'react';
 import { Mail, Phone, MessageCircle, Clock, ShieldCheck } from 'lucide-react';
 import supportIcon from '../../assets/icons/support.png';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 
 export const ContactSupport: React.FC = () => {
   return (
     <section id="soporte" className="py-16 sm:py-20 bg-white text-ink scroll-mt-20">
       <div className="max-w-[1620px] mx-auto px-4 sm:px-8 lg:px-12">
-        <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
-          <h2 className="fm-title">Canales de Soporte para tu Bodega</h2>
-          <p className="text-base sm:text-xl text-ink-soft mt-3">
-            Acompañamos a tu negocio todos los días. Elige el medio que te resulte más rápido desde el mostrador.
-          </p>
-        </div>
+        <ScrollReveal variant="up">
+          <div className="text-center max-w-3xl mx-auto mb-12 sm:mb-16">
+            <h2 className="fm-title">Canales de Soporte para tu Bodega</h2>
+            <p className="text-base sm:text-xl text-ink-soft mt-3">
+              Acompañamos a tu negocio todos los días. Elige el medio que te resulte más rápido desde el mostrador.
+            </p>
+          </div>
+        </ScrollReveal>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-7 sm:gap-8">
           {/* Tarjeta 1: WhatsApp (Naranja) */}
-          <div className="rounded-[28px] bg-surface-orange p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+          <ScrollReveal variant="up" delay={0} className="h-full">
+          <div className="h-full rounded-[28px] bg-surface-orange p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
             <div>
               <div className="flex items-center justify-between mb-5">
                 <span className="bg-brand-primary text-white text-xs font-extrabold uppercase px-3.5 py-1 rounded-full">
@@ -47,9 +51,11 @@ export const ContactSupport: React.FC = () => {
               </span>
             </div>
           </div>
+          </ScrollReveal>
 
           {/* Tarjeta 2: Teléfono (Cian) */}
-          <div className="rounded-[28px] bg-surface-cyan p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+          <ScrollReveal variant="up" delay={110} className="h-full">
+          <div className="h-full rounded-[28px] bg-surface-cyan p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
             <div>
               <div className="w-14 h-14 rounded-2xl bg-brand-primary text-white flex items-center justify-center mb-5 shadow-sm">
                 <Phone className="w-7 h-7 stroke-[2.2]" />
@@ -71,9 +77,11 @@ export const ContactSupport: React.FC = () => {
               <span>Lunes a Sábado: 7:00 AM – 9:00 PM</span>
             </div>
           </div>
+          </ScrollReveal>
 
           {/* Tarjeta 3: Correo (Rosa) */}
-          <div className="rounded-[28px] bg-surface-pink p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+          <ScrollReveal variant="up" delay={220} className="h-full">
+          <div className="h-full rounded-[28px] bg-surface-pink p-7 sm:p-9 flex flex-col justify-between shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
             <div>
               <div className="w-14 h-14 rounded-2xl bg-brand-primary text-white flex items-center justify-center mb-5 shadow-sm">
                 <Mail className="w-7 h-7 stroke-[2.2]" />
@@ -98,6 +106,7 @@ export const ContactSupport: React.FC = () => {
               <span>Respaldo de información garantizado</span>
             </div>
           </div>
+          </ScrollReveal>
         </div>
       </div>
     </section>

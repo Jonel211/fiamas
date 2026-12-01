@@ -1,4 +1,5 @@
 import React, { useState } from 'react';
+import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import cardTiendasImg from '../../assets/images/card-tiendas.png';
 import cardTenderosImg from '../../assets/images/card-tenderos.png';
 import tiendaImg from '../../assets/images/tienda.png';
@@ -29,13 +30,16 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
       <div className="max-w-[1620px] mx-auto px-4 sm:px-8 lg:px-12 space-y-20 sm:space-y-28">
         {/* BLOQUE 1: Cuadrícula 2x2 de tarjetas divididas (imagen + bloque de color con muesca) */}
         <div>
-          <h2 className="fm-title text-center mb-12 sm:mb-16">
-            Más sobre las herramientas Fiamas
-          </h2>
+          <ScrollReveal variant="up">
+            <h2 className="fm-title text-center mb-12 sm:mb-16">
+              Más sobre las herramientas Fiamas
+            </h2>
+          </ScrollReveal>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-7 sm:gap-8">
             {/* TARJETA 1: Imagen izquierda + Naranja derecha */}
-            <div className="rounded-[28px] overflow-hidden bg-surface-orange flex flex-col sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+            <ScrollReveal variant="left" className="h-full">
+            <div className="h-full rounded-[28px] overflow-hidden bg-surface-orange flex flex-col sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
               <div className="relative sm:w-[46%] min-h-[220px] sm:min-h-full bg-[#102A30] overflow-hidden flex flex-col items-center justify-center p-6">
                 <img
                   src={panelLightBg}
@@ -76,9 +80,11 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
               </div>
             </div>
+            </ScrollReveal>
 
             {/* TARJETA 2: Composición roja/teal izquierda + Cian derecha */}
-            <div className="rounded-[28px] overflow-hidden bg-surface-cyan flex flex-col sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+            <ScrollReveal variant="right" delay={100} className="h-full">
+            <div className="h-full rounded-[28px] overflow-hidden bg-surface-cyan flex flex-col sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
               <div className="relative sm:w-[46%] min-h-[220px] sm:min-h-full bg-brand-primary p-6 flex flex-col items-center justify-center">
                 <div className="bg-surface-yellow-soft rounded-2xl p-4 text-center shadow-lg border-2 border-dashed border-brand-primary w-full max-w-[230px]">
                   <span className="text-[11px] font-extrabold uppercase text-ink block">
@@ -121,9 +127,11 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
               </div>
             </div>
+            </ScrollReveal>
 
             {/* TARJETA 3: Amarillo izquierda + Imagen derecha */}
-            <div className="rounded-[28px] overflow-hidden bg-surface-yellow flex flex-col-reverse sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+            <ScrollReveal variant="left" className="h-full">
+            <div className="h-full rounded-[28px] overflow-hidden bg-surface-yellow flex flex-col-reverse sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
               <div className="sm:w-[54%] p-7 sm:p-9 flex flex-col justify-between">
                 <div>
                   <span className="text-sm font-extrabold text-ink block">
@@ -163,9 +171,11 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
               </div>
             </div>
+            </ScrollReveal>
 
             {/* TARJETA 4: Rosa izquierda + Imagen derecha */}
-            <div className="rounded-[28px] overflow-hidden bg-surface-pink flex flex-col-reverse sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+            <ScrollReveal variant="right" delay={100} className="h-full">
+            <div className="h-full rounded-[28px] overflow-hidden bg-surface-pink flex flex-col-reverse sm:flex-row min-h-[330px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
               <div className="sm:w-[54%] p-7 sm:p-9 flex flex-col justify-between">
                 <div>
                   <span className="text-sm font-extrabold text-ink block">
@@ -202,18 +212,22 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 />
               </div>
             </div>
+            </ScrollReveal>
           </div>
         </div>
 
         {/* BLOQUE 2: 2 tarjetas grandes con titulares cursivos (estilo captura 7) */}
         <div>
-          <h2 className="fm-title text-center mb-12 sm:mb-16">
-            Llevar tus cuentas claras es un buen plan
-          </h2>
+          <ScrollReveal variant="up">
+            <h2 className="fm-title text-center mb-12 sm:mb-16">
+              Llevar tus cuentas claras es un buen plan
+            </h2>
+          </ScrollReveal>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-7 sm:gap-8">
             {/* Tarjeta izquierda: Rosa */}
-            <div className="rounded-[28px] overflow-hidden bg-surface-pink flex flex-col sm:flex-row min-h-[380px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+            <ScrollReveal variant="left" className="h-full">
+            <div className="h-full rounded-[28px] overflow-hidden bg-surface-pink flex flex-col sm:flex-row min-h-[380px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
               <div className="sm:w-[54%] p-7 sm:p-10 flex flex-col justify-between">
                 <div>
                   <h3 className="font-display font-extrabold italic text-brand-primary text-3xl sm:text-[38px] leading-[1.08]">
@@ -242,9 +256,11 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
               </div>
             </div>
+            </ScrollReveal>
 
             {/* Tarjeta derecha: Cian */}
-            <div className="rounded-[28px] overflow-hidden bg-surface-cyan flex flex-col sm:flex-row min-h-[380px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
+            <ScrollReveal variant="right" delay={110} className="h-full">
+            <div className="h-full rounded-[28px] overflow-hidden bg-surface-cyan flex flex-col sm:flex-row min-h-[380px] shadow-[0_10px_30px_rgba(0,0,0,0.06)]">
               <div className="sm:w-[54%] p-7 sm:p-10 flex flex-col justify-between">
                 <div>
                   <h3 className="font-display font-extrabold italic text-brand-primary text-3xl sm:text-[38px] leading-[1.08]">
@@ -281,6 +297,7 @@ export const Features: React.FC<FeaturesProps> = ({ onOpenDownload }) => {
                 </div>
               </div>
             </div>
+            </ScrollReveal>
           </div>
         </div>
       </div>

@@ -12,33 +12,46 @@ export const Footer: React.FC<FooterProps> = ({ onOpenDownload, onOpenLegal }) =
   const navigate = useNavigate();
   const location = useLocation();
 
+  const scrollToElement = (targetId: string) => {
+    const el = document.getElementById(targetId);
+    if (el) {
+      const offset = 80;
+      const bodyRect = document.body.getBoundingClientRect().top;
+      const elementRect = el.getBoundingClientRect().top;
+      const elementPosition = elementRect - bodyRect;
+      const offsetPosition = elementPosition - offset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: 'smooth'
+      });
+    }
+  };
+
   const handleNav = (targetId: string) => {
     if (targetId === 'como-funciona') {
-      navigate('/como-funciona');
+      if (location.pathname === '/como-funciona' || location.pathname === '/funcionalidad') {
+        scrollToElement('como-funciona');
+      } else {
+        navigate('/como-funciona');
+      }
       return;
     }
 
     if (targetId === 'soporte' || targetId === 'faq' || targetId === 'contacto') {
-      navigate('/ayuda#' + targetId);
+      const resolvedId = targetId === 'contacto' ? 'atencion-directa' : targetId;
+      if (['/ayuda', '/soporte', '/faq', '/contacto'].includes(location.pathname)) {
+        scrollToElement(resolvedId);
+      } else {
+        navigate('/ayuda#' + resolvedId);
+      }
       return;
     }
 
     // Rutas de secciones de Inicio (solucion, beneficios, caracteristicas)
     const isHomeRoute = ['/', '/solucion', '/beneficios', '/caracteristicas', '/herramientas'].includes(location.pathname);
     if (isHomeRoute) {
-      const el = document.getElementById(targetId);
-      if (el) {
-        const offset = 80;
-        const bodyRect = document.body.getBoundingClientRect().top;
-        const elementRect = el.getBoundingClientRect().top;
-        const elementPosition = elementRect - bodyRect;
-        const offsetPosition = elementPosition - offset;
-
-        window.scrollTo({
-          top: offsetPosition,
-          behavior: 'smooth'
-        });
-      }
+      scrollToElement(targetId);
     } else {
       navigate('/#' + targetId);
     }
