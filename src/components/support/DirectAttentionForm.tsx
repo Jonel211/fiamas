@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useRef, useState } from 'react';
 import { Send, CheckCircle2, ShieldCheck, Loader2 } from 'lucide-react';
 import cardTenderosImg from '../../assets/images/card-tenderos.png';
 import { apiRequest } from '../../services/api';
@@ -42,6 +42,12 @@ export const DirectAttentionForm: React.FC = () => {
   const [isLoading, setIsLoading] = useState(false);
   const [error, setError] = useState('');
 
+  const nameRef = useRef<HTMLInputElement>(null);
+  const storeNameRef = useRef<HTMLInputElement>(null);
+  const phoneRef = useRef<HTMLInputElement>(null);
+  const reasonRef = useRef<HTMLSelectElement>(null);
+  const messageRef = useRef<HTMLTextAreaElement>(null);
+
   const handleFieldChange = (field: keyof typeof formData, value: string) => {
     let sanitizedValue = value;
     if (field === 'phone') {
@@ -55,51 +61,81 @@ export const DirectAttentionForm: React.FC = () => {
     if (error) setError('');
   };
 
+  // Validación progresiva campo por campo: muestra solo el primer error pendiente y enfoca ese campo
   const validateForm = (): boolean => {
-    const newErrors: FormErrors = {};
-
     const trimmedName = formData.name.trim();
     if (!trimmedName) {
-      newErrors.name = 'Ingresa tu nombre completo.';
-    } else if (trimmedName.length < 2) {
-      newErrors.name = 'El nombre debe tener al menos 2 letras.';
-    } else if (!/^[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s.'-]+$/.test(trimmedName)) {
-      newErrors.name = 'El nombre solo debe contener letras y espacios.';
+      setErrors({ name: 'Ingresa tu nombre completo.' });
+      nameRef.current?.focus();
+      return false;
+    }
+    if (trimmedName.length < 2) {
+      setErrors({ name: 'El nombre debe tener al menos 2 letras.' });
+      nameRef.current?.focus();
+      return false;
+    }
+    if (!/^[a-zA-ZáéíóúÁÉÍÓÚñÑüÜ\s.'-]+$/.test(trimmedName)) {
+      setErrors({ name: 'El nombre solo debe contener letras y espacios.' });
+      nameRef.current?.focus();
+      return false;
     }
 
     const trimmedStore = formData.storeName.trim();
     if (!trimmedStore) {
-      newErrors.storeName = 'Ingresa el nombre de tu bodega o tienda.';
-    } else if (trimmedStore.length < 2) {
-      newErrors.storeName = 'El nombre de la bodega debe tener al menos 2 caracteres.';
+      setErrors({ storeName: 'Ingresa el nombre de tu bodega o tienda.' });
+      storeNameRef.current?.focus();
+      return false;
+    }
+    if (trimmedStore.length < 2) {
+      setErrors({ storeName: 'El nombre de la bodega debe tener al menos 2 caracteres.' });
+      storeNameRef.current?.focus();
+      return false;
     }
 
     const trimmedPhone = formData.phone.trim();
     const digits = trimmedPhone.replace(/\D/g, '');
     if (!trimmedPhone) {
-      newErrors.phone = 'Ingresa tu número de WhatsApp o celular.';
-    } else if (/[a-zA-Z]/.test(trimmedPhone) || !/^[+\d\s-]+$/.test(trimmedPhone)) {
-      newErrors.phone = 'El teléfono solo debe contener números.';
-    } else if (digits.length < 9) {
-      newErrors.phone = 'Ingresa un número válido (mínimo 9 dígitos).';
+      setErrors({ phone: 'Ingresa tu número de WhatsApp o celular.' });
+      phoneRef.current?.focus();
+      return false;
+    }
+    if (/[a-zA-Z]/.test(trimmedPhone) || !/^[+\d\s-]+$/.test(trimmedPhone)) {
+      setErrors({ phone: 'El teléfono solo debe contener números.' });
+      phoneRef.current?.focus();
+      return false;
+    }
+    if (digits.length < 9) {
+      setErrors({ phone: 'Ingresa un número válido (mínimo 9 dígitos).' });
+      phoneRef.current?.focus();
+      return false;
     }
 
     const validReasons = Object.keys(REASON_TO_TYPE);
     if (!formData.reason) {
-      newErrors.reason = 'Selecciona un motivo de consulta.';
-    } else if (!validReasons.includes(formData.reason)) {
-      newErrors.reason = 'Selecciona un motivo de consulta válido.';
+      setErrors({ reason: 'Selecciona un motivo de consulta.' });
+      reasonRef.current?.focus();
+      return false;
+    }
+    if (!validReasons.includes(formData.reason)) {
+      setErrors({ reason: 'Selecciona un motivo de consulta válido.' });
+      reasonRef.current?.focus();
+      return false;
     }
 
     const trimmedMsg = formData.message.trim();
     if (!trimmedMsg) {
-      newErrors.message = 'Escribe el detalle de tu consulta.';
-    } else if (trimmedMsg.length < 5) {
-      newErrors.message = 'Por favor ingresa al menos 5 caracteres en tu consulta.';
+      setErrors({ message: 'Escribe el detalle de tu consulta.' });
+      messageRef.current?.focus();
+      return false;
+    }
+    if (trimmedMsg.length < 5) {
+      setErrors({ message: 'Por favor ingresa al menos 5 caracteres en tu consulta.' });
+      messageRef.current?.focus();
+      return false;
     }
 
-    setErrors(newErrors);
-    return Object.keys(newErrors).length === 0;
+    setErrors({});
+    return true;
   };
 
   const handleSubmit = async (e: React.FormEvent) => {
@@ -202,6 +238,7 @@ export const DirectAttentionForm: React.FC = () => {
                         Tu nombre *
                       </label>
                       <input
+                        ref={nameRef}
                         type="text"
                         value={formData.name}
                         onChange={(e) => handleFieldChange('name', e.target.value)}
@@ -222,6 +259,7 @@ export const DirectAttentionForm: React.FC = () => {
                         Nombre de tu bodega *
                       </label>
                       <input
+                        ref={storeNameRef}
                         type="text"
                         value={formData.storeName}
                         onChange={(e) => handleFieldChange('storeName', e.target.value)}
@@ -243,6 +281,7 @@ export const DirectAttentionForm: React.FC = () => {
                       WhatsApp o celular *
                     </label>
                     <input
+                      ref={phoneRef}
                       type="tel"
                       value={formData.phone}
                       onChange={(e) => handleFieldChange('phone', e.target.value)}
@@ -264,6 +303,7 @@ export const DirectAttentionForm: React.FC = () => {
                     </label>
                     <div className="relative w-full min-w-0">
                       <select
+                        ref={reasonRef}
                         value={formData.reason}
                         onChange={(e) => handleFieldChange('reason', e.target.value)}
                         className={`w-full max-w-full min-w-0 truncate text-ellipsis bg-slate-50 border rounded-2xl py-3.5 pl-4 pr-10 text-sm focus:outline-none transition-all cursor-pointer ${
@@ -294,6 +334,7 @@ export const DirectAttentionForm: React.FC = () => {
                       Detalle de tu consulta *
                     </label>
                     <textarea
+                      ref={messageRef}
                       rows={3}
                       value={formData.message}
                       onChange={(e) => handleFieldChange('message', e.target.value)}
