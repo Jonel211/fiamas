@@ -110,7 +110,7 @@ export const HomePage: React.FC = () => {
           ) : (
             <>
               {/* Secciones de Inicio: bloque principal en contenedor amarillo */}
-              <section className="fm-section">
+              <section id="solucion" className="fm-section scroll-mt-20">
                 <div className="fm-container bg-surface-yellow">
                   <ProblemSolution />
                   <Solution onOpenDownload={handleOpenDownload} />
@@ -121,7 +121,7 @@ export const HomePage: React.FC = () => {
           )}
 
           {/* Sección de Descarga: Presente en todas las rutas en la parte inferior */}
-          <DownloadSection />
+          <DownloadSection onOpenDownload={handleOpenDownload} />
 
           {/* Complete Professional Footer inside the sliding section */}
           <Footer onOpenDownload={handleOpenDownload} onOpenLegal={handleOpenLegal} />

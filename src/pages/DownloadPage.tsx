@@ -26,7 +26,7 @@ export const DownloadPage: React.FC = () => {
           </Link>
         </div>
 
-        <DownloadSection />
+        <DownloadSection onOpenDownload={() => setIsModalOpen(true)} />
       </main>
 
       <Footer onOpenDownload={() => setIsModalOpen(true)} onOpenLegal={(type) => setLegalType(type)} />

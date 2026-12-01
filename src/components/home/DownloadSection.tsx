@@ -84,7 +84,11 @@ const APP_CARDS: AppPlanCard[] = [
   }
 ];
 
-export const DownloadSection: React.FC = () => {
+interface DownloadSectionProps {
+  onOpenDownload?: () => void;
+}
+
+export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload }) => {
   const [downloadSuccess, setDownloadSuccess] = useState<'android' | 'ios' | 'swift' | null>(null);
   const [expandedId, setExpandedId] = useState<string | null>(null);
 
@@ -254,7 +258,7 @@ export const DownloadSection: React.FC = () => {
             <div className="pt-2">
               <button
                 type="button"
-                onClick={() => triggerSimulatedDownload('android')}
+                onClick={() => (onOpenDownload ? onOpenDownload() : triggerSimulatedDownload('android'))}
                 className="fm-btn-white min-w-[230px]"
               >
                 Descargar Gratis

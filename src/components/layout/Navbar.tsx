@@ -44,7 +44,9 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenDownload, visible = true }
     setHelpDropdownOpen(false);
     setMobileMenuOpen(false);
 
-    if (location.pathname === '/') {
+    const isHomeRoute = ['/', '/solucion', '/beneficios', '/caracteristicas', '/herramientas'].includes(location.pathname);
+
+    if (isHomeRoute) {
       const element = document.getElementById(sectionId);
       if (element) {
         const offset = 80;

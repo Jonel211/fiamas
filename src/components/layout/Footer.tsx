@@ -24,7 +24,8 @@ export const Footer: React.FC<FooterProps> = ({ onOpenDownload, onOpenLegal }) =
     }
 
     // Rutas de secciones de Inicio (solucion, beneficios, caracteristicas)
-    if (location.pathname === '/') {
+    const isHomeRoute = ['/', '/solucion', '/beneficios', '/caracteristicas', '/herramientas'].includes(location.pathname);
+    if (isHomeRoute) {
       const el = document.getElementById(targetId);
       if (el) {
         const offset = 80;

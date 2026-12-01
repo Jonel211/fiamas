@@ -115,7 +115,7 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
   const nextSlide = () => setSlideIdx((i) => (i === PROMO_SLIDES.length - 1 ? 0 : i + 1));
 
   return (
-    <div id="solucion" className="mt-10 sm:mt-14 space-y-20 sm:space-y-28 scroll-mt-24">
+    <div id="beneficios-mostrador" className="mt-10 sm:mt-14 space-y-20 sm:space-y-28 scroll-mt-24">
       {/* 1. Banner intermedio: ¿Listo para dejar el cuaderno? */}
       <div className="relative max-w-[1040px] mx-auto pt-6 pb-4">
         <div className="bg-surface-yellow-soft rounded-[28px] sm:rounded-[34px] px-6 sm:px-12 py-8 sm:py-10 flex flex-col lg:flex-row items-center justify-between gap-8 shadow-[0_10px_30px_rgba(0,0,0,0.05)]">
