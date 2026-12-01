@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ChevronDown, ChevronUp } from 'lucide-react';
 import { FAQS } from '../../data/landingData.ts';
-import supportIcon from '../../assets/icons/support.png';
+import supportIcon from '../../assets/icons/users/support.png';
 import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 
 export const FaqSection: React.FC = () => {

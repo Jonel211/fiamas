@@ -3,8 +3,8 @@ import { StepCarousel } from './StepCarousel.tsx';
 import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import { INTRO_STEPS } from '../../data/landingData.ts';
 import tiendaImg from '../../assets/images/tienda.png';
-import billeteIcon from '../../assets/icons/billete.png';
-import lightIcon from '../../assets/icons/light.png';
+import billeteIcon from '../../assets/icons/finance/billete.png';
+import lightIcon from '../../assets/icons/features/light.png';
 
 /**
  * Bloque introductorio del Inicio: texto destacado en tarjeta blanca
