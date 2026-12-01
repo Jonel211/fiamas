@@ -131,29 +131,30 @@ export const HowItWorks: React.FC<HowItWorksProps> = ({ onOpenDownload }) => {
   return (
     <section id="como-funciona" className="fm-section scroll-mt-20">
       <div className="fm-container bg-surface-yellow space-y-16 sm:space-y-24">
-        {/* Íconos decorativos superiores */}
-        <img
-          src={homeIcon}
-          alt=""
-          aria-hidden="true"
-          className="hidden md:block absolute top-8 left-6 lg:left-12 w-16 lg:w-20 drop-shadow-lg animate-floaty pointer-events-none"
-        />
-        <img
-          src={gearsIcon}
-          alt=""
-          aria-hidden="true"
-          className="hidden md:block absolute top-8 right-6 lg:right-12 w-20 lg:w-24 drop-shadow-lg animate-floaty [animation-delay:1s] pointer-events-none"
-        />
+        {/* Tarjeta blanca introductoria con íconos decorativos al frente */}
+        <div className="relative max-w-[1280px] mx-auto">
+          <img
+            src={homeIcon}
+            alt=""
+            aria-hidden="true"
+            className="hidden md:block absolute -top-9 -left-4 lg:-left-7 z-20 w-16 lg:w-20 drop-shadow-lg animate-floaty pointer-events-none"
+          />
+          <img
+            src={gearsIcon}
+            alt=""
+            aria-hidden="true"
+            className="hidden md:block absolute -top-10 -right-4 lg:-right-7 z-20 w-20 lg:w-24 drop-shadow-lg animate-floaty [animation-delay:1s] pointer-events-none"
+          />
 
-        {/* Tarjeta blanca introductoria */}
-        <ScrollReveal variant="up">
-          <div className="fm-card max-w-[1280px] mx-auto px-6 sm:px-12 py-7 sm:py-8 text-center">
-            <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
-              Poner en marcha <strong>Fiamas en tu tienda</strong> toma menos de 3 minutos. Sigue estos{' '}
-              <strong>5 pasos sencillos</strong> para digitalizar tu libreta de fiados y empezar a cobrar a tiempo.
-            </p>
-          </div>
-        </ScrollReveal>
+          <ScrollReveal variant="up">
+            <div className="fm-card px-8 sm:px-14 py-7 sm:py-8 text-center">
+              <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
+                Poner en marcha <strong>Fiamas en tu tienda</strong> toma menos de 3 minutos. Sigue estos{' '}
+                <strong>5 pasos sencillos</strong> para digitalizar tu libreta de fiados y empezar a cobrar a tiempo.
+              </p>
+            </div>
+          </ScrollReveal>
+        </div>
 
         {/* Carrusel interactivo 01 - 05 */}
         <ScrollReveal variant="zoom" delay={90}>

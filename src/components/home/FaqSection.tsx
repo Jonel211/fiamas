@@ -19,7 +19,7 @@ export const FaqSection: React.FC = () => {
           src={supportIcon}
           alt=""
           aria-hidden="true"
-          className="hidden md:block absolute top-8 right-8 lg:right-14 w-20 lg:w-24 drop-shadow-lg animate-floaty pointer-events-none"
+          className="hidden md:block absolute top-6 right-6 lg:right-12 z-20 w-20 lg:w-24 drop-shadow-lg animate-floaty pointer-events-none"
         />
 
         {/* Cabecera */}

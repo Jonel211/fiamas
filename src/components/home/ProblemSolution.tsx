@@ -13,30 +13,31 @@ import lightIcon from '../../assets/icons/light.png';
 export const ProblemSolution: React.FC = () => {
   return (
     <div id="problema-solucion" className="relative scroll-mt-24">
-      {/* Íconos decorativos flotantes */}
-      <img
-        src={billeteIcon}
-        alt=""
-        aria-hidden="true"
-        className="hidden md:block absolute -top-6 -left-4 lg:-left-10 w-20 lg:w-24 drop-shadow-xl animate-floaty pointer-events-none"
-      />
-      <img
-        src={lightIcon}
-        alt=""
-        aria-hidden="true"
-        className="hidden md:block absolute -top-12 -right-4 lg:-right-10 w-24 lg:w-32 drop-shadow-xl animate-floaty [animation-delay:1.2s] pointer-events-none"
-      />
+      {/* Texto introductorio con íconos flotantes al frente */}
+      <div className="relative max-w-[1380px] mx-auto">
+        <img
+          src={billeteIcon}
+          alt=""
+          aria-hidden="true"
+          className="hidden md:block absolute -top-9 -left-4 lg:-left-8 z-20 w-18 lg:w-22 drop-shadow-xl animate-floaty pointer-events-none"
+        />
+        <img
+          src={lightIcon}
+          alt=""
+          aria-hidden="true"
+          className="hidden md:block absolute -top-12 -right-4 lg:-right-8 z-20 w-22 lg:w-28 drop-shadow-xl animate-floaty [animation-delay:1.2s] pointer-events-none"
+        />
 
-      {/* Texto introductorio */}
-      <ScrollReveal variant="up">
-        <div className="fm-card max-w-[1380px] mx-auto px-6 sm:px-12 py-7 sm:py-8 text-center">
-          <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
-            Con <strong>Fiamas</strong> podrás digitalizar el <strong>fiado de tu bodega</strong>, conocer el saldo de cada
-            cliente al instante y cobrar sin incomodidades. Descubre qué es, cómo funciona y por qué es{' '}
-            <strong>la mejor forma de dejar el cuaderno</strong> en simples pasos.
-          </p>
-        </div>
-      </ScrollReveal>
+        <ScrollReveal variant="up">
+          <div className="fm-card px-8 sm:px-14 py-7 sm:py-8 text-center">
+            <p className="text-lg sm:text-[22px] leading-relaxed text-ink">
+              Con <strong>Fiamas</strong> podrás digitalizar el <strong>fiado de tu bodega</strong>, conocer el saldo de cada
+              cliente al instante y cobrar sin incomodidades. Descubre qué es, cómo funciona y por qué es{' '}
+              <strong>la mejor forma de dejar el cuaderno</strong> en simples pasos.
+            </p>
+          </div>
+        </ScrollReveal>
+      </div>
 
       {/* Carrusel de preguntas clave */}
       <ScrollReveal variant="zoom" delay={90} className="mt-16 sm:mt-24">

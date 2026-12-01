@@ -153,25 +153,25 @@ export const DirectAttentionForm: React.FC = () => {
         <div className="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
           {/* Columna izquierda informativa con ilustración */}
           <ScrollReveal variant="left" className="lg:col-span-5">
-          <div className="text-center lg:text-left space-y-4">
-            <span className="inline-block bg-brand-primary text-white text-xs font-extrabold uppercase px-4 py-1.5 rounded-full">
-              Atención personalizada
-            </span>
-            <h2 className="fm-title text-left text-center lg:text-left">
-              Envíanos un mensaje directo
-            </h2>
-            <p className="text-base sm:text-lg text-ink leading-relaxed">
-              ¿Necesitas ayuda para pasar las cuentas de tu libreta a Fiamas? Nuestro equipo de mostrador te responde
-              por WhatsApp o llamada hoy mismo.
-            </p>
-            <div className="flex justify-center lg:justify-start pt-2">
-              <img
-                src={cardTenderosImg}
-                alt="Asesoría para tenderos"
-                className="w-44 sm:w-52 object-contain drop-shadow-xl"
-              />
+            <div className="text-center lg:text-left space-y-4">
+              <span className="inline-block bg-brand-primary text-white text-xs font-extrabold uppercase px-4 py-1.5 rounded-full">
+                Atención personalizada
+              </span>
+              <h2 className="fm-title text-left text-center lg:text-left">
+                Envíanos un mensaje directo
+              </h2>
+              <p className="text-base sm:text-lg text-ink leading-relaxed">
+                ¿Necesitas ayuda para pasar las cuentas de tu libreta a Fiamas? Nuestro equipo de mostrador te responde
+                por WhatsApp o llamada hoy mismo.
+              </p>
+              <div className="flex justify-center lg:justify-start pt-2">
+                <img
+                  src={cardTenderosImg}
+                  alt="Asesoría para tenderos"
+                  className="w-44 sm:w-52 object-contain drop-shadow-xl"
+                />
+              </div>
             </div>
-          </div>
           </ScrollReveal>
 
           {/* Columna derecha: tarjeta blanca del formulario */}
