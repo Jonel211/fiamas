@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChevronLeft, ChevronRight, Smartphone, WifiOff, ShieldCheck, BarChart3 } from 'lucide-react';
+import { ChevronLeft, ChevronRight, ShieldCheck } from 'lucide-react';
 import { ScrollReveal } from '../ui/ScrollReveal.tsx';
 import tenderoCardImg from '../../assets/images/card-tenderos.png';
 import tenderoPhoto from '../../assets/images/tendero.jpg';
