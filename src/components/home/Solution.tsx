@@ -43,68 +43,68 @@ const PROMO_SLIDES: PromoSlide[] = [
   {
     id: 'whatsapp',
     titleTop: 'Cobranza por WhatsApp',
-    titleMain: 'AUTOMÁTICA*',
-    subtitle: 'en cada fiado y abono registrado en mostrador',
-    pillText: 'Recibos claros • Sin discusiones • ',
+    titleMain: 'EN 3 TONOS*',
+    subtitle: 'envía vouchers PNG con el logo de tu bodega y detalle de productos',
+    pillText: 'Respetuoso • Firme • Urgente • ',
     pillAccent: 'Tu cliente no instala nada',
     ctaLabel: 'Probar ahora',
     bgImage: panelDarkBg,
-    rightHeader: 'Impacto en tu bodega',
-    stat1Big: '5',
-    stat1Unit: 'SEG',
-    stat1Sub: 'para anotar',
-    stat1Badge: '0 papel',
-    stat2Big: '98',
-    stat2Unit: '%',
-    stat2Sub: 'de cobro efectivo',
-    stat2Badge: 'Sin roces',
-    footnote: 'Envío de recibos digitales y recordatorios cordiales incluidos en tu cuenta Fiamas',
+    rightHeader: 'Cobranza sin fricciones',
+    stat1Big: '3',
+    stat1Unit: 'TONOS',
+    stat1Sub: 'de recordatorio',
+    stat1Badge: 'WhatsApp',
+    stat2Big: '1',
+    stat2Unit: 'TOQUE',
+    stat2Sub: 'voucher con logo',
+    stat2Badge: 'Imagen PNG',
+    footnote: 'Personaliza el tono del mensaje y adjunta el voucher visual del saldo directamente al chat del vecino',
     centerBadgeIcon: notificationIcon,
-    centerBadgeLabel: 'Avisos y recibos al instante'
+    centerBadgeLabel: 'Vouchers y avisos al instante'
   },
   {
     id: 'escaner',
-    titleTop: 'Despacho con Escáner',
+    titleTop: 'Escáner, Peso y Cobros',
     titleMain: 'YAPE & PLIN*',
-    subtitle: 'registra productos por unidad o peso y cobra al instante',
-    pillText: 'Lector de barras • Venta por kilo • ',
-    pillAccent: 'Cuadre de caja al día',
-    ctaLabel: 'Ver cómo funciona',
+    subtitle: 'despacha por unidad o kilo y registra pagos parciales o múltiples',
+    pillText: 'Lector de barras • Venta por kg • ',
+    pillAccent: 'Efectivo, Yape y Plin',
+    ctaLabel: 'Descargar App',
     bgImage: panelLightBg,
     rightHeader: 'Velocidad en mostrador',
-    stat1Big: '3',
-    stat1Unit: 'TOQUES',
-    stat1Sub: 'por venta fiada',
-    stat1Badge: 'Ultra rápido',
+    stat1Big: '5',
+    stat1Unit: 'PDF',
+    stat1Sub: 'reportes exportables',
+    stat1Badge: 'Con gráficas',
     stat2Big: '100',
-    stat2Unit: '%',
-    stat2Sub: 'pagos conciliados',
-    stat2Badge: 'Yape / Plin',
-    footnote: 'Registra pagos en efectivo, Yape o Plin y descuenta del saldo automáticamente',
+    stat2Unit: 'PTS',
+    stat2Sub: 'ranking de scoring',
+    stat2Badge: 'Podio Top 3',
+    footnote: 'Registra pagos en Efectivo, Yape o Plin y exporta reportes PDF por día, semana, mes o histórico',
     centerBadgeIcon: plinIcon,
-    centerBadgeLabel: 'Cobros integrados'
+    centerBadgeLabel: 'Cobros y reportes PDF'
   },
   {
     id: 'nube',
-    titleTop: 'Respaldo en la Nube',
-    titleMain: '100% OFFLINE*',
-    subtitle: 'sigue anotando aunque se vaya el internet en el local',
-    pillText: 'Sincronización segura • Panel Web • ',
-    pillAccent: 'Cero pérdida de cuentas',
-    ctaLabel: 'Crear cuenta gratis',
+    titleTop: 'Modo Offline SQLite',
+    titleMain: '+ NUBE PREMIUM*',
+    subtitle: 'sigue anotando aunque se vaya el internet en tu bodega',
+    pillText: 'Base local SQLite • Multi-tienda • ',
+    pillAccent: 'Sincronización Premium',
+    ctaLabel: 'Descargar gratis',
     bgImage: panelDarkBg,
-    rightHeader: 'Seguridad para tu capital',
-    stat1Big: '24/7',
-    stat1Unit: 'NUBE',
-    stat1Sub: 'copias automáticas',
-    stat1Badge: 'Encriptado',
-    stat2Big: '0',
-    stat2Unit: 'S/',
-    stat2Sub: 'perdidos por extravío',
-    stat2Badge: 'Recuperable',
-    footnote: 'Si cambias o pierdes tu celular, recuperas toda tu cartera solo con tu número',
+    rightHeader: 'Control sin interrupciones',
+    stat1Big: '100',
+    stat1Unit: '%',
+    stat1Sub: 'operativo offline',
+    stat1Badge: 'Sin internet',
+    stat2Big: 'QR',
+    stat2Unit: 'PROPIO',
+    stat2Sub: 'exportable con logo',
+    stat2Badge: 'Multi-tienda',
+    footnote: 'Opera sin conexión en tu celular y activa la sincronización en la nube (Premium) para respaldo continuo',
     centerBadgeIcon: backupsIcon,
-    centerBadgeLabel: 'Tus cuentas siempre a salvo'
+    centerBadgeLabel: 'Offline + Respaldo Premium'
   }
 ];
 
@@ -216,7 +216,8 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
                   App para Clientes
                 </h3>
                 <p className="mt-2 text-sm sm:text-base text-ink-soft leading-relaxed">
-                  Tus vecinos consultan su saldo, compras fiadas y abonos desde su celular con total transparencia.
+                  Tus vecinos escanean tu QR y consultan en vivo sus fiados, límite disponible, score (0–100) y boletas
+                  de pago.
                 </p>
                 <button onClick={onOpenDownload} className="fm-btn mt-4 py-2.5 px-7 text-sm">
                   Conoce más
@@ -234,10 +235,11 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
               <div className="relative fm-card p-6 sm:p-8 text-center flex-1">
                 <span className="hidden lg:block absolute -right-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-l-[12px] border-l-white" />
                 <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
-                  ¡Recibos y cobros por WhatsApp al instante!
+                  ¡Vouchers PNG y cobros por WhatsApp en 3 tonos!
                 </h3>
                 <p className="mt-3 text-sm sm:text-base text-ink-soft leading-relaxed">
-                  Envía comprobantes detallados con fecha y productos. Cuentas claras conservan la amistad y la clientela.
+                  Envía vouchers con el logo de tu bodega eligiendo tono Respetuoso, Firme o Urgente. Cuentas claras
+                  conservan la confianza.
                 </p>
               </div>
               <div className="hidden lg:flex w-16 h-16 rounded-2xl bg-surface-yellow border-[3px] border-ink items-center justify-center shrink-0 rotate-[-8deg] shadow-sm">
@@ -262,10 +264,11 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
               <div className="relative fm-card p-6 sm:p-8 text-center flex-1">
                 <span className="hidden lg:block absolute -left-3 top-1/2 -translate-y-1/2 w-0 h-0 border-y-[10px] border-y-transparent border-r-[12px] border-r-white" />
                 <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
-                  Funciona 100% sin internet en tu local
+                  Opera 100% sin internet + Nube Premium
                 </h3>
                 <p className="mt-3 text-sm sm:text-base text-ink-soft leading-relaxed">
-                  Sigue despachando aunque se corte la señal. Todo se sincroniza en la nube apenas vuelve la conexión.
+                  Anota fiados offline con SQLite local aunque se vaya la señal, y activa la sincronización en la nube
+                  con el plan Premium.
                 </p>
               </div>
             </div>
@@ -277,10 +280,10 @@ export const Solution: React.FC<SolutionProps> = ({ onOpenDownload }) => {
           <div className="relative fm-card p-6 sm:p-7 text-center">
             <span className="hidden lg:block absolute -top-3 left-1/2 -translate-x-1/2 w-0 h-0 border-x-[10px] border-x-transparent border-b-[12px] border-b-white" />
             <h3 className="font-display font-bold text-brand-primary text-2xl sm:text-[28px] leading-tight">
-              Semáforo y límite por vecino
+              Ranking de Scoring (0–100) y límites
             </h3>
             <p className="mt-2 text-sm sm:text-base text-ink-soft">
-              Asigna un tope de crédito prudente y recibe alertas antes de sobreendeudar.
+              Define topes de crédito por cliente, sigue su historial de puntualidad y premia a tu Top 3 de pagadores.
             </p>
           </div>
         </ScrollReveal>

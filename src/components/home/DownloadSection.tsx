@@ -36,12 +36,12 @@ const APP_CARDS: AppPlanCard[] = [
     avatarIcon: tenderoAvatarIcon,
     avatarName: 'MOSTRADOR',
     avatarSub: 'Bodegas y tiendas',
-    bonusHighlight: 'MODO 100% OFFLINE',
-    bonusSub: 'Sincronización automática',
+    bonusHighlight: 'MODO OFFLINE + QR',
+    bonusSub: 'Sincronización en nube (Premium)',
     details: [
-      'Registro de fiados y abonos en 5 segundos',
-      'Comprobantes automáticos por WhatsApp',
-      'Lector de código de barras integrado'
+      'Escáner de código de barras y venta por unidad o kilo',
+      'Vouchers PNG y recordatorios por WhatsApp en 3 tonos',
+      'Reportes financieros PDF con gráficas y multi-tienda'
     ],
     ctaText: 'Descargar en Android'
   },
@@ -54,32 +54,32 @@ const APP_CARDS: AppPlanCard[] = [
     storeSub: 'iPhone & iPad',
     avatarIcon: tenderoAvatarIcon,
     avatarName: 'ADMINISTRACIÓN',
-    avatarSub: 'Face ID & Touch ID',
-    bonusHighlight: 'RESPALDO EN NUBE 24/7',
-    bonusSub: 'Reportes en tiempo real',
+    avatarSub: 'Multi-tienda y PDF',
+    bonusHighlight: 'REPORTES PDF + SCORING',
+    bonusSub: 'Sincronización en nube (Premium)',
     details: [
-      'Control consolidado de cuentas por cobrar',
-      'Semáforo de riesgo y límites por vecino',
-      'Recuperación inmediata al cambiar de equipo'
+      'Ranking de scoring (0–100) y límites de crédito por vecino',
+      'Cobros múltiples en Efectivo, Yape y Plin',
+      'Código QR exportable con el logo de tu bodega'
     ],
     ctaText: 'Descargar en iPhone'
   },
   {
     id: 'swift',
     topBadge: 'Para el Cliente',
-    title: 'iPhone',
+    title: 'Android & iOS',
     storeIcon: appStoreIcon,
-    storeName: 'APP STORE',
-    storeSub: 'Disponible en iOS',
+    storeName: 'MÓVIL',
+    storeSub: 'Android & iOS',
     avatarIcon: customerIcon,
     avatarName: 'CLIENTES',
     avatarSub: 'Saldos transparentes',
-    bonusHighlight: 'YAPE • PLIN • EFECTIVO',
-    bonusSub: 'Con historial de compras',
+    bonusHighlight: 'SCORE 0–100 • BOLETAS',
+    bonusSub: 'Tus pagos en tienda al instante',
     details: [
-      'Consulta en vivo el detalle de tus compras fiadas',
-      'Revisa cada abono registrado por tu bodega',
-      'Vinculación rápida escaneando el QR de la tienda'
+      'Vinculación rápida escaneando el QR de cada bodega',
+      'Consulta fiados, límite disponible y tu score de pagador',
+      'Comprobantes de pago descargables y notificaciones'
     ],
     ctaText: 'Descargar App Clientes'
   }
@@ -107,7 +107,7 @@ export const DownloadSection: React.FC<DownloadSectionProps> = ({ onOpenDownload
         <div className="fm-container bg-surface-pink">
           <ScrollReveal variant="up">
             <h2 className="fm-title text-center max-w-4xl mx-auto mb-12 sm:mb-16">
-              Conoce las aplicaciones Fiamas + Panel de Control
+              Conoce las aplicaciones Fiamas para Tenderos y Clientes
             </h2>
           </ScrollReveal>
 
